@@ -9,6 +9,6 @@ Subteam Assignments:
 * Katie - prototype design/implementation
 * Gene - leader of server-side group
 * Alex - databases on server-side group
-* James - server-side group
+* James - client-side and server-side group
 * Deborah - leader of client-side group
 * Bethany - client-side group
