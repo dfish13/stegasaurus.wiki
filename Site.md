@@ -33,7 +33,7 @@ Site Static Files (images, CSS ...): `cd site/main/static/main/`
 
 ***
 
-### Django Site Breakdown ###
+### Stegasaurus Django Site Breakdown ###
 If you get curious and look through the Site folder in this repo you will notice there is a directory called `main` and a directory called `stegasaurus`. `stegasaurus` is the Django project overall. The directory called `main` is our "main app" which holds all of our views, templates, forms, etc. for the site.
 
 
