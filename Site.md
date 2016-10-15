@@ -3,6 +3,18 @@ I'll assume here that you already have python3 (please get it if you don't.). Wh
 
 ***
 
+### How to Run the Site Locally on Your Machine ###
+(Assuming Linux/Unix or OSX environment... let me know if you have issue with Windows we can try there.)
+Once you have all of the files pulled from the repo, go into the site directory within the repo with `cd site`.
+
+You should now be in `stegasaurus/site/`. If you do `ls` you should see `manage.py` among a couple of other files - this means you are in the right place. From where you are execute this command `python manage.py runserver`. You should see the following message in your terminal:
+
+![Screenshot of runserver](http://i.imgur.com/eyL02Hv.png)
+
+If you do, open your browser and go to `http://127.0.0.1:8000/`. You should now be able to interact with the site.
+
+***
+
 
 **Paths to important directories and files needed to work on the site are listed below.**
 
