@@ -5,6 +5,11 @@ When you pull from this repository, in the main level of it you will see a requi
 
 ***
 
+### Stegasaurus Django Site Breakdown ###
+If you get curious and look through the Site folder in this repo you will notice there is a directory called `main` and a directory called `stegasaurus`. `stegasaurus` is the Django project overall. The directory called `main` is our "main app" which holds all of our views, templates, forms, etc. for the site.
+
+***
+
 ### How to Run the Stegasaurus Web App Locally on Your Machine ###
 (Assuming Linux/Unix or OSX environment... let me know if you have issue with Windows we can try there.)
 
@@ -33,10 +38,6 @@ Site Templates: `cd site/main/templates/main/<page>.html`
 
 Site Static Files (images, CSS ...): `cd site/main/static/main/`
 
-***
-
-### Stegasaurus Django Site Breakdown ###
-If you get curious and look through the Site folder in this repo you will notice there is a directory called `main` and a directory called `stegasaurus`. `stegasaurus` is the Django project overall. The directory called `main` is our "main app" which holds all of our views, templates, forms, etc. for the site.
 
 
 
