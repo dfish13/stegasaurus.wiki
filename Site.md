@@ -6,17 +6,17 @@ I'll assume here that you already have python3 (please get it if you don't.). Wh
 
 **Paths to important directories and files needed to work on the site are listed below.**
 
-Site/Database Settings: site/stegasaurus/settings.py
+Site/Database Settings: `cd site/stegasaurus/settings.py`
 
-Database Models: site/main/models.py
+Database Models: `cd site/main/models.py`
 
-Adding/Modifying Views: site/main/views.py
+Adding/Modifying Views: `cd site/main/views.py`
 
-Site URLS: site/main/urls.py
+Site URLS: `cd site/main/urls.py`
 
-Site Templates: site/main/templates/main/<page>.html
+Site Templates: `cd site/main/templates/main/<page>.html`
 
-Site Static Files (images, CSS ...): site/main/static/main/
+Site Static Files (images, CSS ...): `cd site/main/static/main/`
 
 
 
