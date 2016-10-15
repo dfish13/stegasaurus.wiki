@@ -3,7 +3,7 @@ I'll assume here that you already have python3 (please get it if you don't.). Wh
 
 ***
 
-### How to Run the Site Locally on Your Machine ###
+### How to Run the Stegasaurus Web App Locally on Your Machine ###
 (Assuming Linux/Unix or OSX environment... let me know if you have issue with Windows we can try there.)
 
 Once you have all of the files pulled from the repo, go into the site directory within the repo with `cd site`.
