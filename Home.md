@@ -12,3 +12,6 @@ Subteam Assignments:
 * James - client-side and server-side group
 * Deborah - leader of client-side group
 * Bethany - client-side group
+
+#Meeting 09/19/16
+#*
