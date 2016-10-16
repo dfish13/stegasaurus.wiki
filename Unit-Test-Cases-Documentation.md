@@ -1,4 +1,6 @@
 # Unit Test Cases
+* https://docs.djangoproject.com/en/1.10/topics/testing/overview/
+* https://docs.djangoproject.com/en/1.10/intro/tutorial05/
 ## Log-in Page
 ### Invalid Log-in Display
 ## New Processing Job Page
