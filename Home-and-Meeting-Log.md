@@ -25,8 +25,8 @@ Subteam Assignments:
 ##Second Team Meeting 10/03/2016
 * Full attendance in Dirac Study Room 301N 6:30 p.m.
 * Revised member work assignments and updated changes to member roles.
-** Katie Brodhead will be working with Duncan Fisher on prototype code.
-** Jennifer Yarboro will be writing testing scripts for the application.
+* Katie Brodhead will be working with Duncan Fisher on prototype code.
+* Jennifer Yarboro will be writing testing scripts for the application.
 * Jennifer reviews the Milestone 2 Class Diagram to explain project specifications
 * Deborah Venuti agrees on using the Django Web Framework
 
