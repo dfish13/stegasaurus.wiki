@@ -14,16 +14,16 @@
 ### Unit Test Case Group
 * Develop step-by-step user implementations with every possible output for every possible input.
 
-** Log-in page has correct input and incorrect input. Incorrect input gives the error log in page. Correct input redirects the user to their account profile.
+* Log-in page has correct input and incorrect input. Incorrect input gives the error log in page. Correct input redirects the user to their account profile.
 
 ## As a user, I want to upload my carrier image and my files to be hidden in the image to the application.
 
 ### Client-side Group
 * Develop an upload page that gives a user interface to submit two images.
 
-** Should include two upload buttons and one submit button.
+* Should include two upload buttons and one submit button.
 
-** Submit button does not become selectable until carrier and hidden message images have been uploaded.
+* Submit button does not become selectable until carrier and hidden message images have been uploaded.
 
 ### Server-side Group
 * Develop support for the upload page with submit button redirecting to a new page and upload buttons opening a file selection interface.
