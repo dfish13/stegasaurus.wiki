@@ -3,12 +3,15 @@
 ### Client-side Group
 * Must develop a log in page for the user to enter their account information, including their email and password
 * Must develop an error log in page if the email and password does not match records in the database
-*### Server-side Group
+
+### Server-side Group
 * Must develop a database to store the emails and passwords of users.
 * Must develop back-end support for the log in page and error log in page
-*### Prototype Group
+
+### Prototype Group
 * Does nothing
-*### Unit Test Case Group
+
+### Unit Test Case Group
 * Develop step-by-step user implementations with every possible output for every possible input.
 ** Log-in page has correct input and incorrect input. Incorrect input gives the error log in page. Correct input redirects the user to their account profile.
 
