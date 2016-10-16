@@ -23,6 +23,10 @@ You should now be in `stegasaurus/site/`. If you do `ls` you should see `manage.
 
 If you do, open your browser and go to `http://127.0.0.1:8000/`. You should now be able to interact with the site.
 
+**To access the admin side of the site:**
+Go to `http://127.0.0.1:8000/admin`
+
+
 ***
 
 
