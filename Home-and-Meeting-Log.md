@@ -32,6 +32,8 @@ Subteam Assignments:
 
 ##Third Team Meeting 10/10/2016
 * Attendance in Dirac Study Room 305 6:30 p.m.
-* TO DO: Write out main points
+* Duncan explained the LSB Process algorithm and demonstrated the prototype
 
 ##Fourth Team Meeting 10/17/2016
+* Attendance at Deborah's house 6:30 p.m.
+* Deborah demonstrated how to set up the application on a local machine
