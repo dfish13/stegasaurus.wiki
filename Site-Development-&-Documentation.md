@@ -13,7 +13,7 @@ If you get curious and look through the Site folder in this repo you will notice
 
 ***
 
-## How to Run the Stegasaurus Web App Locally on Your Machine ##
+## How to Run and Work on the Stegasaurus Web App Locally on Your Machine ##
 (Assuming Linux/Unix or OSX environment... let me know if you have issue with Windows we can try there.)
 
 Once you have all of the files pulled from the repo, go into the site directory within the repo with `cd site`.
