@@ -1,7 +1,7 @@
 ## Setting Up for Local Development ##
 **If you do not have Python 3.0 or newer please get it before you do anything else.**
 
-Do your work out of the `site-dev` branch or another branch!! **Do not work directly out of master.** Let Deborah know if you plan on merging site changes from site-dev or another branch to master before you do. If you need help doing this let someone know.
+Do your work in a new branch!! **Do not work directly out of master.** Let Deborah know if you plan on merging site changes from site-dev or another branch to master before you do. If you need help doing this let someone know.
 
 When you pull from this repository, in the main level of it you will see a requirements.txt file. This has the required dependencies to be able to work on the site (aka Django mainly). Just to keep things consistent, if you haven't already installed Django, you can run `pip install -r requirements.txt` to get the same version I have been using to work on the site. Or you can open the `requirements.txt` file and check the Django version and pip install it manually within your virtual environment. If you need help setting up a virtual environment just ask!
 
