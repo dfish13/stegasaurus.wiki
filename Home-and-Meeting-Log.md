@@ -37,3 +37,4 @@ Subteam Assignments:
 ##Fourth Team Meeting 10/17/2016
 * Attendance at Deborah's house 6:30 p.m.
 * Deborah demonstrated how to set up the application on a local machine
+* Discussion of Milestone 3 contents and specifications
