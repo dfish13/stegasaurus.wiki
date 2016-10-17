@@ -1,18 +1,19 @@
-### Setting Up for Local Development ###
+## Setting Up for Local Development ##
 **If you do not have Python 3.0 or newer please get it before you do anything else.**
 
+Do your work out of the `site-dev` branch or another branch!! **Do not work directly out of master.** Also let Deborah know if you plan on merging site changes from site-dev or another branch to master before you do. If you need help doing this let someone know.
 
-When you pull from this repository, in the main level of it you will see a requirements.txt file. This has the required dependencies to be able to work on the site (aka Django mainly). Just to keep things consistent, if you haven't already installed Django, you can run `pip install -r requirements.txt` to get the same version I have been using to work on the site.
+When you pull from this repository, in the main level of it you will see a requirements.txt file. This has the required dependencies to be able to work on the site (aka Django mainly). Just to keep things consistent, if you haven't already installed Django, you can run `pip install -r requirements.txt` to get the same version I have been using to work on the site. Or you can open the `requirements.txt` file and check the Django version and pip install it manually within your virtual environment. If you need help setting up a virtual environment just ask!
 
 
 ***
 
-### Stegasaurus Django Site Breakdown ###
+## Stegasaurus Django Site Breakdown ##
 If you get curious and look through the Site folder in this repo you will notice there is a directory called `main` and a directory called `stegasaurus`. `stegasaurus` is the Django project overall. The directory called `main` is our "main app" which holds all of our views, templates, forms, etc. for the site.
 
 ***
 
-### How to Run the Stegasaurus Web App Locally on Your Machine ###
+## How to Run the Stegasaurus Web App Locally on Your Machine ##
 (Assuming Linux/Unix or OSX environment... let me know if you have issue with Windows we can try there.)
 
 Once you have all of the files pulled from the repo, go into the site directory within the repo with `cd site`.
@@ -30,7 +31,7 @@ Go to `http://127.0.0.1:8000/admin`
 ***
 
 
-**Paths to important directories and files needed to work on the site are listed below.**
+##Paths to important directories and files needed to work on the site are listed below.#
 
 Site/Database Settings: `cd site/stegasaurus/settings.py`
 
@@ -40,9 +41,9 @@ Adding/Modifying Views: `cd site/main/views.py`
 
 Site URLS: `cd site/main/urls.py`
 
-Site Templates: `cd site/main/templates/main/<page>.html`
+Site Templates (html): `cd site/main/templates/main/<page>.html`
 
-Site Static Files (images, CSS ...): `cd site/main/static/main/`
+Site Static Files (images, CSS, JavaScript ...): `cd site/main/static/main/`
 
 
 
