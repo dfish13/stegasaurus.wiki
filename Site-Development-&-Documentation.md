@@ -3,12 +3,12 @@ If you have not gone through this set up please follow it thoroughly!
 
 ***
 
-###Pre-requisites###
-**Get Python 3.0 or newer if you do not already have it.**
+###Pre-requisites (Get these if you do not have them already!)###
+**Get Python 3.0 or newer**
 
 <https://www.python.org/downloads/>
 
-**Get git if you do not already have it.**
+**Get git**
 
 I recommend getting Homebrew for installing packages on mac (<http://brew.sh/>)
 
