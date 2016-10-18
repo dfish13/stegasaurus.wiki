@@ -5,9 +5,11 @@ If you have not gone through this set up please follow it thoroughly!
 
 ###Pre-requisites###
 **Get Python 3.0 or newer if you do not already have it.**
+
 <https://www.python.org/downloads/>
 
 **Get git if you do not already have it.**
+
 I recommend getting Homebrew for installing packages on mac (<http://brew.sh/>)
 
 If you have Homebrew just type `brew install git` into your command line.
