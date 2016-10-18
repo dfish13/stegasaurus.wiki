@@ -20,6 +20,22 @@ If you do not have Homebrew, <https://git-scm.com/book/en/v1/Getting-Started-Ins
 
 Mac: <http://postgresapp.com/>
 
+Download the zip, unzip it, and more the PostgreSQL app into your Applications folder.
+
+Open a terminal and from the command line open the `~/.bash_profile` file with whatever editor you want. 
+
+Add this line to your `~/.bash_profile` file:
+
+`export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/latest/bin`
+
+Save and close the file. 
+
+To check that you can now access PostgrSQL from the command line open a new terminal window and type `psql`. You should now see something like this:
+
+![psql](http://i.imgur.com/gVnjlut.png)
+
+If you do, you're all set. Type `\q` into the terminal and hit enter to exit from the psql shell.
+
 Other: <https://www.postgresql.org/download/>
 
 **Get VirtualEnv**
@@ -34,7 +50,7 @@ On mac you should see this window, and a small elephant in your top bar:
 
 ![PostgreSQL Window](http://i.imgur.com/AikBe9v.png)
 
-cd into a directory you want to work out of
+Open your terminal and 
 
 
 
