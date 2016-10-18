@@ -2,7 +2,11 @@
 **If you do not have Python 3.0 or newer please get it before you do anything else.**
 <https://www.python.org/downloads/>
 
-> test test 
+**If you do not have git please get it before you do anything else too!.**
+> If you have homebrew (http://brew.sh/) just run `brew install git`
+
+**Pulling Master**
+cd into a directory you want to work out of 
 
 
 
