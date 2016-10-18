@@ -113,7 +113,7 @@ You should now have Django, Psycopg2, Pillow, and Numpy installed within your vi
 
 ###Step 6: Migrate the Database into your Local Branch Copy of the Site###
 
-Assuming you are still within the stegasaurus repo directory, `cd site` to go into the `site` directory. This is where all of the Django site project files are.
+Assuming you are still within the `stegasaurus` repo directory, `cd site` to go into the `site` directory. This is where all of the Django site project files are.
 
 If you run ls you should see a directory called `main`, a file called `manage.py` and a directory called `stegasaurus`. 
 
@@ -123,7 +123,16 @@ Execute the following commands to migrate the database we created earlier into y
 
 `python manage.py migrate`
 
-###Step 7: Check if Everything Works!###
+###Step 7: Create a Super User for Access to the Admin Page.###
+Assuming you are still within the `site` directory, type `python manage.py createsuperuser`. You will be prompted to enter a username, an email, and a password twice.
+
+I recommend the following:
+
+username: `admin`
+email: admin@steg.com
+password: <Anything you will remember>
+
+###Step 8: Check if Everything Works!###
 
 Type `python manage.py runserver` while within the `site` directory to run the project server. You should see something like this:
 
@@ -135,6 +144,8 @@ Open a browser and in the URL bar type `http://127.0.0.1:8000`
 
 If you see something like the image below, everything is working! You're done setting up.
 ![site](http://i.imgur.com/ZCYdYYW.png)
+
+To access the admin side of the site, in your URL type `http://127.0.0.1:8000/admin` and log in with the super user credentials we created in step 7.
 
 **If you have ANY issues or questions, please let Deborah know and she will help try resolve it.**
 
