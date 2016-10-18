@@ -83,7 +83,7 @@ If you type 'git branch' you should see 'master' as the only branch at the momen
 
 Type 'git branch site-dev`.
 
-If you type `git branch` you should now see `master` and `site-dev` listed. 
+If you type `git branch` you should now see `*master` and `site-dev` listed. The `*` next to master means that you are currently in that branch.
 
 Type `git checkout site-dev` to switch to the `site-dev` branch.
 
