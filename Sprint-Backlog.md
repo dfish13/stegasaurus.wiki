@@ -11,5 +11,4 @@ TODO: Add user stories here and who it is assigned to, then break the user story
 | James Riley           |          |                |                              |           |
 | Jennifer Yarboro      |          |                |                              |           |
 | Katie Brodhead        |          |                |                              |           |
-| Yevgeniy Ryasnianskiy |          |                | Log in functionality         |           |
-|                       |          |                | Registration functionality   |           |
+| Yevgeniy Ryasnianskiy |          |                | Log in functionality,  Registration functionality         |           |
