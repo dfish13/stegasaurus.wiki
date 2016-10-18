@@ -1,4 +1,4 @@
-Add user stories here and who it is assigned to, then break the user story down into smaller tasks and add it to the spring backlog
+TODO: Add user stories here and who it is assigned to, then break the user story down into smaller tasks and add it to the spring backlog
 
 ## Tracking User Stories ##
 
