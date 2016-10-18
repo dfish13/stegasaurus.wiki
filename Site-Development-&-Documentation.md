@@ -22,8 +22,18 @@ Mac: <http://postgresapp.com/>
 
 Other: <https://www.postgresql.org/download/>
 
-###Get the Most Recent Files###
-cd into a directory you want to work out of 
+**Get VirtualEnv**
+Once you have Python on your system type `pip3 install virtualenv` into your command line. Virtualenv will let you create a virtual environment for you to install packages into for development.
+
+###Set Up a PostgreSQL Database###
+
+Once you installed PostgreSQL, launch it.
+
+On mac you should see this window, and a small elephant in your top bar:
+
+[PostgreSQL Window](http://i.imgur.com/AikBe9v.png)
+
+cd into a directory you want to work out of
 
 
 
