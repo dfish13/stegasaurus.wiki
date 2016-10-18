@@ -75,7 +75,23 @@ You now have a database named `steganography` that you will be using locally any
 ###Step 3: Get Files from the git Repository Site-Dev Branch###
 In your terminal, `cd` into a directory you plan on working out of for this project.
 
-*UNDER CONSTRUCTION*
+Type 'git clone https://github.com/dfish13/stegasaurus.git' to clone the repository into your directory.
+
+'cd stegasaurus' to move into the 'stegasaurus' project repo.
+
+If you type 'git branch' you should see 'master' as the only branch at the moment. 
+
+Type 'git branch site-dev`.
+
+If you type `git branch` you should now see `master` and `site-dev` listed. 
+
+Type `git checkout site-dev` to switch to the `site-dev` branch.
+
+Type `git pull origin site-dev` to make sure your `site-dev` branch is up to date with the remote `site-dev` branch.
+
+Now, whenever you need to pull from `site-dev` type `git pull origin site-dev`.
+
+**Please, BEFORE YOU COMMIT ANYTHING check in Slack or via text if anyone else is also working out of the site-dev branch at the same time as you. If they are, and you need to commit, *let them know you are going to commit and tell them to pull after you do!!***
 
 ###Step 4: Set up a VirtualEnv###
 
