@@ -9,7 +9,7 @@ TODO: Add user stories here and who it is assigned to, then break the user story
 | Bethany Sanders       | User profile functionality and features         |                |                              |           |
 | Deborah Venuti        |          |                | Toggle navigation for logged in users; layout base html templates for the site                             |           |
 | Duncan Fisher         |          |                |                              |           |
-| James Riley           |          |                |                              |           |
+| James Riley           | URL dispatch regex         |                |                              |           |
 | Jennifer Yarboro      |          |                |                              |           |
 | Katie Brodhead        |          |                |                              |           |
 | Yevgeniy Ryasnianskiy |          |                | Login logic;  Registration logic         |           |
