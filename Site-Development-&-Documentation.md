@@ -20,7 +20,7 @@ If you do not have Homebrew, <https://git-scm.com/book/en/v1/Getting-Started-Ins
 
 Mac: <http://postgresapp.com/>
 
-Download the zip, unzip it, and more the PostgreSQL app into your Applications folder.
+Download the zip, unzip it, and move the PostgreSQL app into your Applications folder.
 
 Open a terminal and from the command line open the `~/.bash_profile` file with whatever editor you want. 
 
