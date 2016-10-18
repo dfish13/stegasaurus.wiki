@@ -52,10 +52,25 @@ On mac you should see this window, and a small elephant in your top bar:
 
 Open your terminal and type `psql` and you should see something like this:
 
-![psql]
+![psql](http://i.imgur.com/gVnjlut.png)
 
+Execute the following commands in your terminal one at a time to set up the local database you will use for this site development and testing:
 
+`CREATE DATABASE steganography;`
 
+`CREATE USER team WITH PASSWORD 'password';`
+
+`ALTER ROLE team SET client_encoding TO 'utf8';`
+
+`ALTER ROLE team SET default_transaction_isolation TO 'read committed';`
+
+`ALTER ROLE team SET timezone TO 'UTC';`
+
+`GRANT ALL PRIVILEGES ON DATABASE steganography TO team;`
+
+`\q`
+
+You now have a database named `steganography` that you will be using locally any time you work on the site. Whenever you plan on working on the site, launch the PostgreSQL app and you are good to go.
 
 
 
