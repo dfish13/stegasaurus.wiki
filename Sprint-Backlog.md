@@ -5,7 +5,7 @@ TODO: Add user stories here and who it is assigned to, then break the user story
 | Team Member           | Assigned | In Development | Ready for Test               | Completed |
 |-----------------------|----------|----------------|------------------------------|-----------|
 | Alexander Sumner      |          |                |                              |           |
-| Bethany Sanders       |          |                |                              |           |
+| Bethany Sanders       | User profile functionality and features         |                |                              |           |
 | Deborah Venuti        |          |                | Toggle navigation for logged in users; layout base html templates for the site                             |           |
 | Duncan Fisher         |          |                |                              |           |
 | James Riley           |          |                |                              |           |
