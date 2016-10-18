@@ -3,7 +3,11 @@
 <https://www.python.org/downloads/>
 
 **If you do not have git please get it before you do anything else too!.**
-I recommend getting Homebrew for installing packages on mac (<http://brew.sh/>) just run `brew install git`
+I recommend getting Homebrew for installing packages on mac (<http://brew.sh/>)
+
+If you have Homebrew just type `brew install git` into your command line.
+
+If you do not have Homebrew, <https://git-scm.com/book/en/v1/Getting-Started-Installing-Git>.
 
 **Pulling Master**
 cd into a directory you want to work out of 
