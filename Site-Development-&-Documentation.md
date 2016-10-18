@@ -1,6 +1,6 @@
 ##Setting Up for Local Development for the First Time (Mac, but similar for Linux)##
 If you have not gone through this set up please follow it thoroughly!
-
+If you have ANY issues or questions, please let Deborah know and she will help try resolve it.
 ***
 
 ###Step 1: Pre-requisites (Get these if you do not have them already!)###
@@ -111,20 +111,37 @@ You should now have Django, Psycopg2, Pillow, and Numpy installed within your vi
 > **FYI:** Whenever you are going to interact with the site files or develop for the site you MUST activate this virtual environment so that you have access to Django and the other packages!
 
 
+###Step 6: Migrate the Database into your Local Branch Copy of the Site###
 
+Assuming you are still within the stegasaurus repo directory, `cd site` to go into the `site` directory. This is where all of the Django site project files are.
 
+If you run ls you should see a directory called `main`, a file called `manage.py` and a directory called `stegasaurus`. 
 
+Execute the following commands to migrate the database we created earlier into your local project:
 
+`python manage.py makemigrations`
 
-Do your work in a new branch!! **Do not work directly out of master.** Let Deborah know if you plan on merging site changes from site-dev or another branch to master before you do. If you need help doing this let someone know.
+`python manage.py migrate`
 
-When you pull from this repository, in the main level of it you will see a requirements.txt file. This has the required dependencies to be able to work on the site (aka Django mainly). Just to keep things consistent, if you haven't already installed Django, you can run `pip install -r requirements.txt` to get the same version I have been using to work on the site. Or you can open the `requirements.txt` file and check the Django version and pip install it manually within your virtual environment. If you need help setting up a virtual environment just ask!
+###Step 7: Check if Everything Works!###
 
+Type `python manage.py runserver` while within the `site` directory to run the project server. You should see something like this:
+
+![runserv](http://i.imgur.com/Zp7w4b5.png)
+
+This means that the local project is successfully running.
+
+Open a browser and in the URL bar type `http://127.0.0.1:8000`
+
+If you see something like the image below, everything is working! You're done setting up.
+![site](http://i.imgur.com/ZCYdYYW.png)
+
+**If you have ANY issues or questions, please let Deborah know and she will help try resolve it.**
 
 ***
 
 ## Stegasaurus Django Site Breakdown ##
-If you get curious and look through the Site folder in this repo you will notice there is a directory called `main` and a directory called `stegasaurus`. `stegasaurus` is the Django project overall. The directory called `main` is our "main app" which holds all of our views, templates, forms, etc. for the site.
+If you look through the `site` directory in this repo you will notice there is a directory called `main` and a directory called `stegasaurus`. `stegasaurus` is the Django project overall. The directory called `main` is our "main app" which holds all of our views, templates, forms, etc. for the site.
 
 ***
 
