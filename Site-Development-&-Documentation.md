@@ -3,7 +3,7 @@
 <https://www.python.org/downloads/>
 
 **If you do not have git please get it before you do anything else too!.**
-> If you have homebrew (http://brew.sh/) just run `brew install git`
+I recommend getting Homebrew for installing packages on mac (<http://brew.sh/>) just run `brew install git`
 
 **Pulling Master**
 cd into a directory you want to work out of 
