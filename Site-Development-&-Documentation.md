@@ -159,17 +159,19 @@ If you look through the `site` directory in this repo you will notice there is a
 ## How to Run and Work on the Stegasaurus Web App Locally on Your Machine ##
 (Assuming Linux/Unix or OSX environment... let me know if you have issue with Windows we can try there.)
 
-Once you have all of the files pulled from the repo, go into the site directory within the repo with `cd site`.
+Activate your virtual environment with `source VIRTUALENV_NAME/bin/activate`.
 
-You should now be in `stegasaurus/site/`. If you do `ls` you should see `manage.py` among a couple of other files - this means you are in the right place. From where you are execute this command `python manage.py runserver`. You should see the following message in your terminal:
+Go into the `site` directory within the stegasaurus repo.
+
+You should now be in `stegasaurus/site/`. If you do `ls` you should see `manage.py` among a couple of other files - this means you are in the right place. From where you are, execute this command `python manage.py runserver`. You should see the following message in your terminal:
 
 ![Screenshot of runserver](http://i.imgur.com/eyL02Hv.png)
 
 If you do, open your browser and go to `http://127.0.0.1:8000/`. You should now be able to interact with the site.
 
 **To access the admin side of the site:**
-Go to `http://127.0.0.1:8000/admin`
 
+Go to `http://127.0.0.1:8000/admin` and log in with the super user credentials you should have already created if you followed my steps above.
 
 ***
 
