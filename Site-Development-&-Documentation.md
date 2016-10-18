@@ -15,7 +15,9 @@ If you have Homebrew just type `brew install git` into your command line.
 If you do not have Homebrew, <https://git-scm.com/book/en/v1/Getting-Started-Installing-Git>.
 
 **Get PostgreSQL**
+
 Mac: <http://postgresapp.com/>
+
 Other: <https://www.postgresql.org/download/>
 
 ###Get the Most Recent Files###
