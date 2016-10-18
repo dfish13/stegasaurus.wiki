@@ -83,22 +83,35 @@ Type `cd stegasaurus` to go into the repository you just cloned and execute the 
 
 `git push origin YOUR_NAME-dev`
 
-You can see all branches created by using :
+You can see all branches created by using `git branch`. The branch you are currently in should have an asterisk to the left of it.
 
-`git branch`
-Which will show :
-
->* YOUR_NAME-dev
->  master
-
-
-
-
+You now have your branch which you will be working out of.
 
 ###Step 4: Set up a VirtualEnv###
 
-Make sure you are in the directory you planned on working out of  from step 3 and type `virtualenv -p python3 steg-venv`
-This will create a virtual environment which you will work out of for this projects development.
+Make sure you are in the directory you planned on working out of from step 3 (if you are still within the stegasaurus directory, type `cd ..` to get out of it.) and type `virtualenv -p python3 steg-venv`
+This will create a virtual environment named `steg-venv` which you will work out of for this projects development.
+
+To activate the virtual environment, type `source steg-venv/bin/activate`.
+
+You should now see the name of your virtual environment, which is active:
+
+![venv](http://i.imgur.com/gSGfQiR.png)
+
+To deactivate a virtual environment type `deactivate` from any directory. But for now, leave it activated.
+
+###Step 5: Install Django and Other Requirements into your Virtual Environment###
+
+`cd` back into the stegasaurus repo directory and type `ls`, you should see a file named `requirements.txt` among other things.
+
+Type `pip3 install -r requirements.txt`
+
+You should now have Django, Psycopg2, Pillow, and Numpy installed within your virtual environment.
+
+> **FYI:** Whenever you are going to interact with the site files or develop for the site you MUST activate this virtual environment so that you have access to Django and the other packages!
+
+
+
 
 
 
