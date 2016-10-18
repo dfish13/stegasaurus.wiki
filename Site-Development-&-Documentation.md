@@ -153,7 +153,19 @@ If you see something like the image below, everything is working! You're done se
 
 To access the admin side of the site, in your URL type `http://127.0.0.1:8000/admin` and log in with the super user credentials we created in step 7.
 
-**Please, BEFORE YOU COMMIT ANYTHING check in Slack or via text if anyone is working out of the site-dev branch at the same time as you. If they are, and you need to commit, let them know you are going to commit and tell them to pull after you do!!**
+**Please, BEFORE YOU COMMIT OR PUSH ANYTHING check in Slack or via text if anyone is working out of the site-dev branch at the same time as you. If they are, and you need to commit, let them know you are going to commit and tell them to pull after you do!!**
+
+To pull from `site-dev` type `git pull origin site-dev`
+
+To see changes in your branch type `git status`.
+
+To add files you want to commit type `git add FILENAME` to add a specific file to the commit.
+
+To commit, type `git commit -m " TYPE A MESSAGE HERE ABOUT WHAT YOU ARE COMMITTING "` but keep the quotation marks.
+
+To push, type `git push origin site-dev`
+
+Refer to the git docs or Google if you want to know how to do other things.
 
 **If you have ANY issues or questions, please let Deborah know and she will help try resolve it.**
 
