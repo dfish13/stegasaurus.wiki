@@ -1,16 +1,24 @@
 ##Setting Up for Local Development for the First Time (Mac, but similar for Linux)##
+If you have not gone through this set up please follow it thoroughly!
+
+***
+
 ###Pre-requisites###
-**If you do not have Python 3.0 or newer please get it before you do anything else.**
+**Get Python 3.0 or newer if you do not already have it.**
 <https://www.python.org/downloads/>
 
-**If you do not have git please get it before you do anything else too!.**
+**Get git if you do not already have it.**
 I recommend getting Homebrew for installing packages on mac (<http://brew.sh/>)
 
 If you have Homebrew just type `brew install git` into your command line.
 
 If you do not have Homebrew, <https://git-scm.com/book/en/v1/Getting-Started-Installing-Git>.
 
-###Pulling Master###
+**Get PostgreSQL**
+Mac: <http://postgresapp.com/>
+Other: <https://www.postgresql.org/download/>
+
+###Get the Most Recent Files###
 cd into a directory you want to work out of 
 
 
