@@ -72,20 +72,10 @@ Execute the following commands in your terminal one at a time to set up the loca
 
 You now have a database named `steganography` that you will be using locally any time you work on the site. Whenever you plan on working on the site, launch the PostgreSQL app and you are good to go.
 
-###Step 3: Get Files from the git Repository to Your Own Branch###
+###Step 3: Get Files from the git Repository Site-Dev Branch###
 In your terminal, `cd` into a directory you plan on working out of for this project.
 
-Type `git clone https://github.com/dfish13/stegasaurus.git` into your command line to clone the repository onto your machine.
-
-Type `cd stegasaurus` to go into the repository you just cloned and execute the following commands in your command line to set up a branch for you to work out of.
-
-`git checkout -b YOUR_NAME-dev` change YOUR_NAME to your actual first name.
-
-`git push origin YOUR_NAME-dev`
-
-You can see all branches created by using `git branch`. The branch you are currently in should have an asterisk to the left of it.
-
-You now have your branch which you will be working out of.
+*UNDER CONSTRUCTION*
 
 ###Step 4: Set up a VirtualEnv###
 
