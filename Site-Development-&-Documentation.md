@@ -3,7 +3,7 @@ If you have not gone through this set up please follow it thoroughly!
 
 ***
 
-###Pre-requisites (Get these if you do not have them already!)###
+###Step 1: Pre-requisites (Get these if you do not have them already!)###
 **Get Python 3.0 or newer**
 
 <https://www.python.org/downloads/>
@@ -42,7 +42,7 @@ Other: <https://www.postgresql.org/download/>
 
 Once you have Python on your system, type `pip3 install virtualenv` into your command line. Virtualenv will let you create a virtual environment for you to install packages into for development. We will set one up further down in this wiki.
 
-###Set Up a PostgreSQL Database###
+###Step 2: Set Up a PostgreSQL Database###
 
 Once you installed PostgreSQL, launch it.
 
@@ -71,6 +71,35 @@ Execute the following commands in your terminal one at a time to set up the loca
 `\q`
 
 You now have a database named `steganography` that you will be using locally any time you work on the site. Whenever you plan on working on the site, launch the PostgreSQL app and you are good to go.
+
+###Step 3: Get Files from our git Repository###
+In your terminal, `cd` into a directory you plan on working out of for this project.
+
+Type `git clone https://github.com/dfish13/stegasaurus.git` into your command line to clone the repository onto your machine.
+
+Type `cd stegasaurus` to go into the repository you just cloned and execute the following commands in your command line to set up a branch for you to work out of.
+
+`git checkout -b YOUR_NAME-dev` change YOUR_NAME to your actual first name.
+
+`git push origin YOUR_NAME-dev`
+
+You can see all branches created by using :
+
+`git branch`
+Which will show :
+
+>* YOUR_NAME-dev
+>  master
+
+
+
+
+
+###Step 4: Set up a VirtualEnv###
+
+Make sure you are in the directory you planned on working out of  from step 3 and type `virtualenv -p python3 steg-venv`
+This will create a virtual environment which you will work out of for this projects development.
+
 
 
 
