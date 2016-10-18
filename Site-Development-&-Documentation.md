@@ -91,7 +91,7 @@ Type `git pull origin site-dev` to make sure your `site-dev` branch is up to dat
 
 Now, whenever you need to pull from `site-dev` type `git pull origin site-dev`.
 
-**Please, BEFORE YOU COMMIT ANYTHING check in Slack or via text if anyone else is also working out of the site-dev branch at the same time as you. If they are, and you need to commit, *let them know you are going to commit and tell them to pull after you do!!***
+>**Please, BEFORE YOU COMMIT ANYTHING check in Slack or via text if anyone else is also working out of the site-dev branch at the same time as you. If they are, and you need to commit, *let them know you are going to commit and tell them to pull after you do!!**
 
 ###Step 4: Set up a VirtualEnv###
 
