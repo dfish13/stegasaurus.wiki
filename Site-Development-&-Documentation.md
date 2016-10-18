@@ -1,5 +1,13 @@
-## Setting Up for Local Development ##
+## Setting Up for Local Development for the First Time (Mac, but similar for Linux) ##
 **If you do not have Python 3.0 or newer please get it before you do anything else.**
+<https://www.python.org/downloads/>
+
+> test test 
+
+
+
+
+
 
 Do your work in a new branch!! **Do not work directly out of master.** Let Deborah know if you plan on merging site changes from site-dev or another branch to master before you do. If you need help doing this let someone know.
 
