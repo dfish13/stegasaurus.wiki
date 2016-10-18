@@ -12,4 +12,4 @@ TODO: Add user stories here and who it is assigned to, then break the user story
 | James Riley           | Initial view creation and URL dispatching; Improve URL dispatching regex to limit URL paths          |                |                              |           |
 | Jennifer Yarboro      |          |                |                              |           |
 | Katie Brodhead        |          |                |                              |           |
-| Yevgeniy Ryasnianskiy |          |                | Login logic;  Registration logic         |           |
+| Yevgeniy Ryasnianskiy |          |                | User Login logic;  User Registration logic         |           |
