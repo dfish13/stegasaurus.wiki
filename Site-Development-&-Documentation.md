@@ -72,7 +72,7 @@ Execute the following commands in your terminal one at a time to set up the loca
 
 You now have a database named `steganography` that you will be using locally any time you work on the site. Whenever you plan on working on the site, launch the PostgreSQL app and you are good to go.
 
-###Step 3: Get Files from our git Repository###
+###Step 3: Get Files from the git Repository to Your Own Branch###
 In your terminal, `cd` into a directory you plan on working out of for this project.
 
 Type `git clone https://github.com/dfish13/stegasaurus.git` into your command line to clone the repository onto your machine.
