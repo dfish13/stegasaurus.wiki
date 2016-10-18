@@ -1,4 +1,4 @@
-## Setting Up for Local Development for the First Time (Mac, but similar for Linux) ##
+# Setting Up for Local Development for the First Time (Mac, but similar for Linux) #
 **If you do not have Python 3.0 or newer please get it before you do anything else.**
 <https://www.python.org/downloads/>
 
@@ -9,7 +9,7 @@ If you have Homebrew just type `brew install git` into your command line.
 
 If you do not have Homebrew, <https://git-scm.com/book/en/v1/Getting-Started-Installing-Git>.
 
-**Pulling Master**
+###Pulling Master###
 cd into a directory you want to work out of 
 
 
