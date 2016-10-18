@@ -6,7 +6,7 @@ TODO: Add user stories here and who it is assigned to, then break the user story
 |-----------------------|----------|----------------|------------------------------|-----------|
 | Alexander Sumner      |          |                |                              |           |
 | Bethany Sanders       |          |                |                              |           |
-| Deborah Venuti        |          |                | Toggle navigation for logged in users, layout base html templates for profile, login, register, about, and home                             |           |
+| Deborah Venuti        |          |                | Toggle navigation for logged in users | layout base html templates for profile, login, register, about, and home                             |           |
 | Duncan Fisher         |          |                |                              |           |
 | James Riley           |          |                |                              |           |
 | Jennifer Yarboro      |          |                |                              |           |
