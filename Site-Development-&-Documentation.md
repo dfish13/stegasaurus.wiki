@@ -66,6 +66,8 @@ Execute the following commands in your terminal one at a time to set up the loca
 
 `ALTER ROLE team SET timezone TO 'UTC';`
 
+`ALTER USER team CREATEDB`
+
 `GRANT ALL PRIVILEGES ON DATABASE steganography TO team;`
 
 `\q`
