@@ -5,11 +5,11 @@ TODO: Add user stories here and who it is assigned to, then break the user story
 
 | Team Member           | Assigned | In Development | Ready for Test               | Completed |
 |-----------------------|----------|----------------|------------------------------|-----------|
-| Alexander Sumner      |          |                |                              |           |
+| Alexander Sumner      | Develop support for holding the carrier and hidden message images |                |                              |           |
 | Bethany Sanders       | User profile functionality and features         |                |                              |           |
-| Deborah Venuti        |          |                | Toggle navigation for logged in users; layout base html templates for the site                             | Develop a log in page for the user to enter their account information, including their email and password          |
-| Duncan Fisher         |          |                |   Python prototype steganographic functions                           |           |
+| Deborah Venuti        | Error log in page if the email and password are invalid|                | Toggle navigation for logged in users; layout base html templates for the site | Develop a log in page for the user to enter their account information, including their email and password |
+| Duncan Fisher         |          |                | Python prototype steganographic functions                           |           |
 | James Riley           | Improve URL dispatching regex to limit URL paths          |                | Initial view creation and URL dispatching                             |           |
-| Jennifer Yarboro      |          |                |                              |           |
-| Katie Brodhead        |          |                |                              |           |
-| Yevgeniy Ryasnianskiy |          |                | User Login logic;  User Registration logic         |           |
+| Jennifer Yarboro      |          | Develop step-by-step user implementations with every possible output for every possible input |                              |           |
+| Katie Brodhead        | Ensure that the images submitted by the user are discovered by the image processing software |                |                              |           |
+| Yevgeniy Ryasnianskiy | Develop support for the upload page with submit button redirecting to a new page and upload buttons opening a file selection interface |                | User Login logic;  User Registration logic         |           |
