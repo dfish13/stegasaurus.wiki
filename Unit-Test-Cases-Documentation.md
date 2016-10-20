@@ -28,8 +28,7 @@
    + A valid username and password redirects to the profile page.
    + An invalid username and password displays an error message.
       - A username without an '@steg.com' will display a 'please include an '@' with a domain' message.
-* S-UT4 
-### Invalid Log-in Display
+
 ## New Processing Job Page
 ### Display Results
 ### Buttons/Redirection
