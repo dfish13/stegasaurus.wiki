@@ -5,19 +5,30 @@
 * Unit Test Cases have only been developed for what has been implemented in Iteration 1. These Unit Test Cases are a template for the automated test scripts still currently being developed.
 
 ## Home Page
-* UT1 checks for response from server that the webpage has loaded
-* UT2 checks all redirects are working correctly to other pages if User is not logged in.
-   + Redirect to 'HOME' or 'Stegasaurus' returns home page
-   + Redirect to 'ABOUT' returns about page
-   + Redirect to 'SIGN IN' returns signin page
-* UT3 checks all redirects are working correctly to other pages if User is logged in.
-   + Redirect to 'HOME' or 'Stegasaurus' returns home page
-   + Redirect to 'ABOUT' returns about page
-   + Redirect to 'Profile' returns profile page
-   + Redirect to 'Sign Out' returns home page 
+* H-UT1 checks for response from server that the webpage has loaded.
+* H-UT2 checks all redirects are working correctly to other pages if User is not logged in.
+   + Redirect to 'HOME' or 'Stegasaurus' returns home page.
+   + Redirect to 'ABOUT' returns about page.
+   + Redirect to 'SIGN IN' returns sign-in page.
+* H-UT3 checks all redirects are working correctly to other pages if User is logged in.
+   + Redirect to 'HOME' or 'Stegasaurus' returns home page.
+   + Redirect to 'ABOUT' returns about page.
+   + Redirect to 'Profile' returns profile page.
+   + Redirect to 'Sign Out' returns home page.
 
-## Log-in Page
-* Unit test checks 
+## Sign-in Page
+* S-UT1 checks for response from server that the webpage has loaded.
+* S-UT2 checks all redirects are working correctly to other pages.
+   + Redirect to 'SIGN IN' returns sign-in page.
+   + Redirect to 'HOME' or 'Stegasaurus' returns home page.
+   + Redirect to 'ABOUT' returns about page.
+   + Redirect to 'REGISTER' returns register page
+* S-UT3 checks for correct functionality of the username and password fields.
+   + Any combination of blank entries displays a 'please fill out this field' message.
+   + A valid username and password redirects to the profile page.
+   + An invalid username and password displays an error message.
+      - A username without an '@steg.com' will display a 'please include an '@' with a domain' message.
+* S-UT4 
 ### Invalid Log-in Display
 ## New Processing Job Page
 ### Display Results
