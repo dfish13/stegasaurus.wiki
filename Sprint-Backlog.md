@@ -6,7 +6,7 @@ TODO: Add user stories here and who it is assigned to, then break the user story
 | Team Member           | Assigned | In Development | Ready for Test               | Completed |
 |-----------------------|----------|----------------|------------------------------|-----------|
 | Alexander Sumner      | Develop support for holding the carrier and hidden message images |                |                              |           |
-| Bethany Sanders       | User profile functionality and features         |                |                              |           |
+| Bethany Sanders       |         |User profile functionality and features                 |                              |           |
 | Deborah Venuti        | |Error log in page if the email and password are invalid | Toggle navigation for logged in users; layout base html templates for the site | Develop a log in page for the user to enter their account information, including their email and password |
 | Duncan Fisher         |          |                | Python prototype steganographic functions                           |           |
 | James Riley           | Improve URL dispatching regex to limit URL paths          |                | Initial view creation and URL dispatching                             |           |
