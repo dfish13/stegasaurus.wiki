@@ -77,13 +77,13 @@ You now have a database named `steganography` that you will be using locally any
 ###Step 3: Get Files from the git Repository Site-Dev Branch###
 In your terminal, `cd` into a directory you plan on working out of for this project.
 
-Type 'git clone https://github.com/dfish13/stegasaurus.git' to clone the repository into your directory.
+Type `git clone https://github.com/dfish13/stegasaurus.git` to clone the repository into your directory.
 
-'cd stegasaurus' to move into the 'stegasaurus' project repo.
+`cd stegasaurus` to move into the `stegasaurus` project repo.
 
-If you type 'git branch' you should see 'master' as the only branch at the moment. 
+If you type `git branch` you should see `master` as the only branch at the moment. 
 
-Type 'git branch site-dev`.
+Type `git branch site-dev`.
 
 If you type `git branch` you should now see `*master` and `site-dev` listed. The `*` next to master means that you are currently in that branch.
 
