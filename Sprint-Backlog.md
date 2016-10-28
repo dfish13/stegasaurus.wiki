@@ -1,5 +1,5 @@
 ## User Stories ##
-To see an overview and break down of User Stories from which the tasks below are derived, please look at the [User Stories Documentation](https://github.com/dfish13/stegasaurus/wiki/User-Stories-Documentation).
+To see an overview and break-down of User Stories from which the tasks below are derived, please look at the [User Stories Documentation](https://github.com/dfish13/stegasaurus/wiki/User-Stories-Documentation).
 
 ## Tracking User Stories ##
 
