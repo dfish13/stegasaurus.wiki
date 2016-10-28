@@ -1,5 +1,5 @@
 ## User Stories ##
-TODO: Add user stories here and who it is assigned to, then break the user story down into smaller tasks and add it to the spring backlog
+To see an overview and break down of User Stories from which the tasks below are derived, please look at the [User Stories Documentation](https://github.com/dfish13/stegasaurus/wiki/User-Stories-Documentation).
 
 ## Tracking User Stories ##
 
