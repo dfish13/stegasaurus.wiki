@@ -33,4 +33,8 @@ Then `python manage.py migrate`
 
 If you got no errors, try running the site again with `python manage.py runserver` and going to the encrypt page.
 
+If everything works you should now see an upload form for encrypting. 
+
+Let Gene, Duncan or Deborah know if you run into any issues with this or still cannot fix it.
+
 ***
