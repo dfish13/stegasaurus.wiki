@@ -211,33 +211,3 @@ Site URLS: `cd site/main/urls.py`
 Site Templates (html): `cd site/main/templates/main/<page>.html`
 
 Site Static Files (images, CSS, JavaScript ...): `cd site/main/static/main/`
-
-***
-
-##Resolving issues with migrations on recent commit after stega.py was integrated into the site##
-
-![screenshot](http://i.imgur.com/HcUScEV.png)
-
-While postgresql is on, type `psql` in your command line to start psql shell.
-
-`DROP DATABASE steganography;`
-
-`CREATE DATABASE steganography;`
-
-`ALTER ROLE team SET client_encoding TO 'utf8';`
-
-`ALTER ROLE team SET default_transaction_isolation TO 'read committed';`
-
-`ALTER ROLE team SET timezone TO 'UTC';`
-
-`ALTER USER team CREATEDB;`
-
-`GRANT ALL PRIVILEGES ON DATABASE steganography TO team;`
-
-`\q`
-
-Then in the `site` directory type `python manage.py makemigrations`
-
-Then `python manage.py migrate`
-
-If you got no errors, try running the site again with `python manage.py runserver` and going to the encrypt page.
