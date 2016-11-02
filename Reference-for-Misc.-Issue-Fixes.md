@@ -1,5 +1,5 @@
 
-##Resolving issues with migrations on recent commit after stega.py was integrated into the site##
+##Resolving issues with migrations when pulling commit c25d39f after stega.py was integrated into the site##
 
 ![screenshot](http://i.imgur.com/HcUScEV.png)
 
@@ -26,3 +26,5 @@ Then in the `site` directory type `python manage.py makemigrations`
 Then `python manage.py migrate`
 
 If you got no errors, try running the site again with `python manage.py runserver` and going to the encrypt page.
+
+***
