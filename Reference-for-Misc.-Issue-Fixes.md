@@ -27,7 +27,7 @@ While postgresql is on, type `psql` in your command line to start psql shell.
 
 `\q`
 
-Then in the `site` directory type `python manage.py makemigrations`
+Then in the `site` directory type `python manage.py makemigrations main`
 
 Then `python manage.py migrate`
 
