@@ -139,7 +139,7 @@ If you run ls you should see a directory called `main`, a file called `manage.py
 
 Execute the following commands to migrate the database we created earlier into your local project:
 
-`python manage.py makemigrations`
+`python manage.py makemigrations main`
 
 `python manage.py migrate`
 
