@@ -5,7 +5,7 @@ To see an overview and break-down of User Stories from which the tasks below are
 
 | Team Member           | Assigned | In Development | Ready for Test               | Completed |
 |-----------------------|----------|----------------|------------------------------|-----------|
-| Alexander Sumner      |          |  Improve database functionality with additional stored data, Allow multiple files uploaded to data file field              | Create Decrypt page to handle decrypting images, files and text from steganographed images                             |           |
+| Alexander Sumner      |          |  Improve database functionality with additional stored data,               | Create Decrypt page to handle decrypting images, files, and text from steganographed images ;  Allow multiple files uploaded to data file field  ;  implement tarring of the data and pass it to stega.py                            |           |
 | Bethany Sanders       |         |User profile functionality and features; Password reset                |                              Encrypt page; basic user info displayed on User Profile|           |
 | Deborah Venuti        | Flesh out user archive to display history of encryptions | | Improve appearance of sign in and registration forms; Display error message in page if the email and password are invalid; Toggle navigation for logged in users; layout base html templates for the site | Develop a log in page for the user to enter their account information, including their email and password |
 | Duncan Fisher         |   |                 | Integrate steganography program into site                          |           |
