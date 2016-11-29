@@ -4,7 +4,11 @@ When trying to reset your password, you should have two terminal windows open(as
 
 The first terminal window is what you will use to run the site('python manage.py runserver'). As you know, you should be in the 'site' directory to do this. 
 
-In the other terminal window, also navigate to the 'site' directory. Run this command in the command line: 'python -m smtpd -n -c Debugginerver localhost:1025'. This is the command that allows you to use the Terminal window to receive the message. 
+In the other terminal window, also navigate to the 'site' directory. Run this command in the command line: 
+
+python -m smtpd -n -c DebuggingServer localhost:1025
+
+This is the command that allows you to use the Terminal window to receive the message. 
 
 Once that is done, proceed to the site. Go to the settings tab of profile and click the 'reset password' button. Enter your email and submit the information. The site should load a message saying it sent you an email. This is obviously not the case, but I wanted to show the site as it would be if it were live. 
 
