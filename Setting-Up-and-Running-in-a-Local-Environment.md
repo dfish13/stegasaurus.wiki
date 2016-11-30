@@ -1,5 +1,3 @@
-Stegasaurus is a web application. As such, it will require some setup to run locally. You may also visit the following link to access the live site: http://resnus.duckdns.org/
-
 [Setup for Mac OSX](#mac-osx)
 
 [Setup for Unix/Linux](#unixlinux)
@@ -11,11 +9,11 @@ Stegasaurus is a web application. As such, it will require some setup to run loc
 
 ## Mac OSX
 ###Step 1: Pre-requisites (Get these if you do not have them already!)###
-**Python 3.0 or newer**
+**Get Python 3.0 or newer**
 
 <https://www.python.org/downloads/>
 
-**Git**
+**Get git**
 
 I recommend getting Homebrew for installing packages on mac (<http://brew.sh/>)
 
@@ -219,6 +217,103 @@ Site Static Files (images, CSS, JavaScript ...): `cd site/main/static/main/`
 
 ## Unix/Linux
 
+These instructions are specific to Ubuntu 16.04.1 LTS, but they should work on other Debian derived systems.
+
 ***
 
+## 1 - Install git
+
+After you have Ubuntu installed, start it. Open your terminal. Run the following commands to install git: 
+
+```sudo apt-get update```
+
+```sudo apt-get install git```
+
+## 2 - Install PostgreSQL
+
+To install postgreSQL, open your terminal. Run the commands:
+
+```sudo apt-get update```
+
+```sudo apt-get install postgresql postgresql-contrib```
+
+```sudo apt-get install postgresql libpq-dev postgresql-client postgresql-client-common```
+
+## 3 - Install pip for python 3
+
+In you open terminal run the command: ```sudo apt-get install python3-pip```.
+
+## 4 - Install Virtual Environment
+
+In your open terminal run the command: ```pip3 install virtualenv```.
+
+## 5 - Set Up postgreSQL Database
+
+In your open terminal, switch to your postgres account by running the following command: ```sudo -u postgres psql```. To set up your database, run the following commands:
+
+``CREATE DATABASE steganography;```
+
+```CREATE USER team WITH PASSWORD 'password';```
+
+```ALTER ROLE team SET client_encoding TO 'utf8';```
+
+```ALTER ROLE team SET client_encoding TO 'utf8';```
+
+```ALTER ROLE team SET default_transaction_isolation TO 'read committed';```
+
+```ALTER ROLE team SET timezone TO 'UTC';```
+
+```ALTER USER team CREATEDB;```
+
+```GRANT ALL PRIVILEGES ON DATABASE steganography TO team;```
+
+\q
+
+## 6 - Retrieve Repository
+
+Unzip your .zip file containing the repository code into the folder you wish to work out of.
+
+## 7 - Set Up Virtual Environment
+
+In your open terminal, use the ```cd``` command to navigate to your directory which contains the folder stegasaurus. Run the command: ```virtualenv -p python3 steg-venv```. From the same directory, use the command ```source steg-venv/bin/activate``` to activate your virtual environment. Your virtual environment should be active whenever you are working with the site, as well as for the rest of this set up. If you wish to deactivate your virtual environment, run the command: ```deactivate```
+
+## 8 - Install Django and Other Requirements Into Your Virtual Environment. 
+
+Use the ```cd``` command to navigate into the stegasaurus repo directory. Run the command: ```sudo pip3 install -r requirements.txt```
+
+## 9 - Migrate Database Into Local Copy of Site
+
+Use the ```cd``` command to navigate to ```../stegasaurus/site```. Run the commands:
+
+```python3 manage.py makemigrations main```
+
+```python3 manage.py migrate```
+
+## 10 - Create A Super User
+
+This is so that you can access the admin page. To do so, within ```../stegasuarus/site```, run the commands:
+
+```python3 manage.py createsuperuser```. Enter a username, email, and password.
+
+## 11 - Run the Site Locally
+
+Still within ```../stegasaurus/site``` run the command: ```python3 manage.py runserver```. In you browser's address bar, navigate to ```https:://127.0.0.1:8000```.
+
+
 ## Windows
+
+
+The Linux and Windows instructions are largely the same. If you are specifically using a Linux machine, skip to step 3.
+
+## 1 - Install a Virtual Machine
+
+Windows users cannot run the server from a Windows host. They must install a virtual machine so that they can run the server from a Linux host. Oracle VM VirtualBox was used by our team.
+
+## 2 - Install a Virtual machine
+
+Go to the Ubuntu [download page](https://www.ubuntu.com/download/desktop) and download the image for version 16.04.1 LTS. Open VirtualBox. Select the New button. Name your virtual machine, select Type as Linux, and Version as Ubuntu 64 bit (or 32 bit). Click next. Select your memory size. At least 2 GB is recommended for machine to not lag. Click next. Select create a virtual hard disk, and click Create. Select a hard disk file type, and select create. Select whether you want to dynamically allocate the storage or not. The recommended 8.00 GB of space is fine for the purposes of running this site. Click Create and your machine will show up on the left side of your VirtualBox Manager. Select your VM and press click Start. You will be prompted to select a start-up disk. Navigate to where you downloaded the .iso file if it is not already selected and click open. Then click Start. The disk will boot into a live version. Select install Ubuntu, and follow the on-screen installation instructions.
+
+## 3 - Follow the Linux Instructions.
+
+Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Linux instructions above.
+
