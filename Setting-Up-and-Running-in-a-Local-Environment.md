@@ -7,6 +7,7 @@
 
 ***
 
+## Mac OSX
 ###Step 1: Pre-requisites (Get these if you do not have them already!)###
 **Get Python 3.0 or newer**
 
@@ -216,7 +217,6 @@ Site Templates (html): `cd site/main/templates/main/<page>.html`
 
 Site Static Files (images, CSS, JavaScript ...): `cd site/main/static/main/`
 
-## Mac OSX
 
 ## Unix/Linux
 
