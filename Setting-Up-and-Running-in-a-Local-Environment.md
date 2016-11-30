@@ -225,7 +225,7 @@ Still within ```../stegasaurus/site``` run the command: ```python3 manage.py run
 
 Windows users cannot run the server from a Windows host. They must install a virtual machine so that they can run the server from a Linux host. Oracle VM VirtualBox was used by our team.
 
-## 2 - Install a Virtual machine
+## 2 - Setup Linux Image on Virtual Machine
 
 Go to the Ubuntu [download page](https://www.ubuntu.com/download/desktop) and download the image for version 16.04.1 LTS. Open VirtualBox. Select the New button. Name your virtual machine, select Type as Linux, and Version as Ubuntu 64 bit (or 32 bit). Click next. Select your memory size. At least 2 GB is recommended for machine to not lag. Click next. Select create a virtual hard disk, and click Create. Select a hard disk file type, and select create. Select whether you want to dynamically allocate the storage or not. The recommended 8.00 GB of space is fine for the purposes of running this site. Click Create and your machine will show up on the left side of your VirtualBox Manager. Select your VM and press click Start. You will be prompted to select a start-up disk. Navigate to where you downloaded the .iso file if it is not already selected and click open. Then click Start. The disk will boot into a live version. Select install Ubuntu, and follow the on-screen installation instructions.
 
