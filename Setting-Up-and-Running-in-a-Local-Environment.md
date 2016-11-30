@@ -138,8 +138,6 @@ To access the admin side of the site, in your URL type `http://127.0.0.1:8000/ad
 
 These instructions are specific to Ubuntu 16.04.1 LTS, but they should work on other Debian derived systems.
 
-***
-
 ## 1 - Install git
 
 After you have Ubuntu installed, start it. Open your terminal. Run the following commands to install git: 
@@ -218,6 +216,7 @@ This is so that you can access the admin page. To do so, within ```../stegasuaru
 
 Still within ```../stegasaurus/site``` run the command: ```python3 manage.py runserver```. In you browser's address bar, navigate to ```https:://127.0.0.1:8000```.
 
+***
 
 ## Windows
 
