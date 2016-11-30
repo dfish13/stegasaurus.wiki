@@ -1,3 +1,5 @@
+Stegasaurus is a web application. As such, it will require some setup to run locally. You may also visit the following link to access the live site: http://resnus.duckdns.org/
+
 [Setup for Mac OSX](#mac-osx)
 
 [Setup for Unix/Linux](#unixlinux)
