@@ -10,7 +10,7 @@ Stegasaurus is a web application. As such, it will require some setup to build a
 ***
 
 ## Mac OSX
-## 1 - Pre-requisites (Get these if you do not have them already!)
+### 1 - Pre-requisites (Get these if you do not have them already!)
 **Get Python 3.0 or newer**
 
 <https://www.python.org/downloads/>
@@ -49,7 +49,7 @@ Other: <https://www.postgresql.org/download/>
 
 Once you have Python on your system, type `pip3 install virtualenv` into your command line. Virtualenv will let you create a virtual environment for you to install packages into for development. We will set one up further down in this wiki.
 
-## 2 - Set Up a PostgreSQL Database
+### 2 - Set Up a PostgreSQL Database
 
 Once you installed PostgreSQL, launch it.
 
@@ -81,7 +81,7 @@ Execute the following commands in your terminal one at a time to set up the loca
 
 You now have a database named `steganography` that you will be using locally any time you work on the site. Whenever you plan on working on the site, launch the PostgreSQL app and you are good to go.
 
-## 3 - Get Files from the git Repository Site-Dev Branch
+### 3 - Get Files from the git Repository Site-Dev Branch
 In your terminal, `cd` into a directory you plan on working out of for this project.
 
 Type `git clone https://github.com/dfish13/stegasaurus.git` to clone the repository into your directory.
@@ -114,7 +114,7 @@ To push, type `git push origin site-dev`
 
 Refer to the git docs or Google if you want to know how to do other things.
 
-## 4 - Set up a VirtualEnv
+### 4 - Set up a VirtualEnv
 
 Make sure you are in the directory you planned on working out of from step 3 (if you are still within the stegasaurus directory, type `cd ..` to get out of it.) and type `virtualenv -p python3 steg-venv`
 This will create a virtual environment named `steg-venv` which you will work out of for this projects development.
@@ -127,7 +127,7 @@ You should now see the name of your virtual environment, which is active:
 
 To deactivate a virtual environment type `deactivate` from any directory. But for now, leave it activated.
 
-## 5 -  Install Django and Other Requirements into your Virtual Environment
+### 5 -  Install Django and Other Requirements into your Virtual Environment
 
 `cd` back into the stegasaurus repo directory and type `ls`, you should see a file named `requirements.txt` among other things.
 
@@ -138,7 +138,7 @@ You should now have Django, Psycopg2, Pillow, and Numpy installed within your vi
 > **FYI:** Whenever you are going to interact with the site files or develop for the site you MUST activate this virtual environment so that you have access to Django and the other packages!
 
 
-## 6 - Migrate the Database into your Local Branch Copy of the Site
+### 6 - Migrate the Database into your Local Branch Copy of the Site
 
 Assuming you are still within the `stegasaurus` repo directory, `cd site` to go into the `site` directory. This is where all of the Django site project files are.
 
@@ -150,7 +150,7 @@ Execute the following commands to migrate the database we created earlier into y
 
 `python manage.py migrate`
 
-## 7 - Create a Super User for Access to the Admin Page.
+### 7 - Create a Super User for Access to the Admin Page.
 Assuming you are still within the `site` directory, type `python manage.py createsuperuser`. You will be prompted to enter a username, an email, and a password twice.
 
 I recommend the following:
@@ -159,7 +159,7 @@ username: `admin`
 email: admin@steg.com
 password: <Anything you will remember>
 
-## 8 - Check if Everything Works
+### 8 - Check if Everything Works
 
 Type `python manage.py runserver` while within the `site` directory to run the project server. You should see something like this:
 
