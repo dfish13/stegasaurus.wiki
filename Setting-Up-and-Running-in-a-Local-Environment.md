@@ -176,12 +176,10 @@ To access the admin side of the site, in your URL type `http://127.0.0.1:8000/ad
 
 **If you have ANY issues or questions, please let Deborah know and she will help try resolve it.**
 
-***
 
 ## Stegasaurus Django Site Breakdown ##
 If you look through the `site` directory in this repo you will notice there is a directory called `main` and a directory called `stegasaurus`. `stegasaurus` is the Django project overall. The directory called `main` is our "main app" which holds all of our views, templates, forms, etc. for the site.
 
-***
 
 ## How to Run and Work on the Stegasaurus Web App Locally on Your Machine ##
 (Assuming Linux/Unix or OSX environment... let me know if you have issue with Windows we can try there.)
@@ -200,8 +198,6 @@ If you do, open your browser and go to `http://127.0.0.1:8000/`. You should now 
 
 Go to `http://127.0.0.1:8000/admin` and log in with the super user credentials you should have already created if you followed my steps above.
 
-***
-
 
 ##Paths to important directories and files needed to work on the site are listed below.#
 
@@ -217,7 +213,10 @@ Site Templates (html): `cd site/main/templates/main/<page>.html`
 
 Site Static Files (images, CSS, JavaScript ...): `cd site/main/static/main/`
 
+***
 
 ## Unix/Linux
+
+***
 
 ## Windows
