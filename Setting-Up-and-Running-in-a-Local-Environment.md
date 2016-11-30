@@ -1,4 +1,4 @@
-[Setup for Mac OSX](./Setting-Up-and-Running-in-a-Local-Environment#MacOSX)
+[Setup for Mac OSX](./#MacOSX)
 
 
 ***
