@@ -1,6 +1,6 @@
-##Setting Up for Local Development for the First Time (Mac, but similar for Linux)##
-If you have not gone through this set up please follow it thoroughly!
-If you have ANY issues or questions, please let Deborah know and she will help try resolve it.
+[Setup for Mac OSX](.#MacOSX)
+
+
 ***
 
 ###Step 1: Pre-requisites (Get these if you do not have them already!)###
@@ -211,3 +211,9 @@ Site URLS: `cd site/main/urls.py`
 Site Templates (html): `cd site/main/templates/main/<page>.html`
 
 Site Static Files (images, CSS, JavaScript ...): `cd site/main/static/main/`
+
+## Mac OSX
+
+## Unix/Linux
+
+## Windows
