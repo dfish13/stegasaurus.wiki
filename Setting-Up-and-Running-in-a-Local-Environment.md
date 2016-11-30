@@ -184,7 +184,7 @@ In your open terminal, switch to your postgres account by running the following 
 
 ```GRANT ALL PRIVILEGES ON DATABASE steganography TO team;```
 
-\q
+`\q`
 
 ## 6 - Retrieve Repository
 
