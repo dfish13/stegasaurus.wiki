@@ -152,7 +152,7 @@ To install postgreSQL, open your terminal. Run the commands:
 
 In you open terminal run the command: ```sudo apt-get install python3-pip```.
 
-## 3 - Install Virtual Environment
+## 3 - Install VirtualEnv
 
 In your open terminal run the command: ```pip3 install virtualenv```.
 
@@ -178,15 +178,15 @@ In your open terminal, switch to your postgres account by running the following 
 
 `\q`
 
-## 5 - Retrieve Repository
+## 5 - Retrieve Source Code
 
 Unzip your .zip file containing the repository code into the folder you wish to work out of.
 
-## 6 - Set Up Virtual Environment
+## 6 - Set Up a New VirtualEnv
 
 In your open terminal, use the ```cd``` command to navigate to your directory which contains the folder stegasaurus. Run the command: ```virtualenv -p python3 steg-venv```. From the same directory, use the command ```source steg-venv/bin/activate``` to activate your virtual environment. Your virtual environment should be active whenever you are working with the site, as well as for the rest of this set up. If you wish to deactivate your virtual environment, run the command: ```deactivate```
 
-## 7 - Install Django and Other Requirements Into Your Virtual Environment. 
+## 7 - Install Dependencies Into the VirtualEnv 
 
 Use the ```cd``` command to navigate into the stegasaurus repo directory. Run the command: ```sudo pip3 install -r requirements.txt```
 
@@ -198,7 +198,7 @@ Use the ```cd``` command to navigate to ```../stegasaurus/site```. Run the comma
 
 ```python3 manage.py migrate```
 
-## 9 - Create A Super User
+## 9 - Create A Super User for Admin Access
 
 This is so that you can access the admin page. To do so, within ```../stegasuarus/site```, run the commands:
 
