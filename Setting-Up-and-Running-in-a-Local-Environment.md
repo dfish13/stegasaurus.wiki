@@ -10,7 +10,7 @@ Stegasaurus is a web application. As such, it will require some setup to build a
 ***
 
 ## Mac OSX
-## 1 - Get Python 3.0 or newer**
+## 1 - Get Python 3.0 or newer
 
 <https://www.python.org/downloads/>
 
