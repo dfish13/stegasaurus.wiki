@@ -1,4 +1,4 @@
-[Setup for Mac OSX](./#MacOSX)
+[[Setup for Mac OSX|#MacOSX]]
 
 
 ***
