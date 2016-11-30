@@ -317,5 +317,5 @@ Go to the Ubuntu [download page](https://www.ubuntu.com/download/desktop) and do
 
 ## 3 - Follow the Linux Instructions.
 
-Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Linux instructions above.
+Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Linux instructions: [Setup for Unix/Linux](#unixlinux).
 
