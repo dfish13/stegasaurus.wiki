@@ -138,15 +138,7 @@ To access the admin side of the site, in your URL type `http://127.0.0.1:8000/ad
 
 These instructions are specific to Ubuntu 16.04.1 LTS, but they should work on other Debian derived systems.
 
-## 1 - Install git
-
-After you have Ubuntu installed, start it. Open your terminal. Run the following commands to install git: 
-
-```sudo apt-get update```
-
-```sudo apt-get install git```
-
-## 2 - Install PostgreSQL
+## 1 - Install PostgreSQL
 
 To install postgreSQL, open your terminal. Run the commands:
 
@@ -156,15 +148,15 @@ To install postgreSQL, open your terminal. Run the commands:
 
 ```sudo apt-get install postgresql libpq-dev postgresql-client postgresql-client-common```
 
-## 3 - Install pip for python 3
+## 2 - Install pip for python 3
 
 In you open terminal run the command: ```sudo apt-get install python3-pip```.
 
-## 4 - Install Virtual Environment
+## 3 - Install Virtual Environment
 
 In your open terminal run the command: ```pip3 install virtualenv```.
 
-## 5 - Set Up postgreSQL Database
+## 4 - Set Up postgreSQL Database
 
 In your open terminal, switch to your postgres account by running the following command: ```sudo -u postgres psql```. To set up your database, run the following commands:
 
@@ -186,19 +178,19 @@ In your open terminal, switch to your postgres account by running the following 
 
 `\q`
 
-## 6 - Retrieve Repository
+## 5 - Retrieve Repository
 
 Unzip your .zip file containing the repository code into the folder you wish to work out of.
 
-## 7 - Set Up Virtual Environment
+## 6 - Set Up Virtual Environment
 
 In your open terminal, use the ```cd``` command to navigate to your directory which contains the folder stegasaurus. Run the command: ```virtualenv -p python3 steg-venv```. From the same directory, use the command ```source steg-venv/bin/activate``` to activate your virtual environment. Your virtual environment should be active whenever you are working with the site, as well as for the rest of this set up. If you wish to deactivate your virtual environment, run the command: ```deactivate```
 
-## 8 - Install Django and Other Requirements Into Your Virtual Environment. 
+## 7 - Install Django and Other Requirements Into Your Virtual Environment. 
 
 Use the ```cd``` command to navigate into the stegasaurus repo directory. Run the command: ```sudo pip3 install -r requirements.txt```
 
-## 9 - Migrate Database Into Local Copy of Site
+## 8 - Migrate Database Into Local Copy of Site
 
 Use the ```cd``` command to navigate to ```../stegasaurus/site```. Run the commands:
 
@@ -206,13 +198,13 @@ Use the ```cd``` command to navigate to ```../stegasaurus/site```. Run the comma
 
 ```python3 manage.py migrate```
 
-## 10 - Create A Super User
+## 9 - Create A Super User
 
 This is so that you can access the admin page. To do so, within ```../stegasuarus/site```, run the commands:
 
 ```python3 manage.py createsuperuser```. Enter a username, email, and password.
 
-## 11 - Run the Site Locally
+## 10 - Run the Site Locally
 
 Still within ```../stegasaurus/site``` run the command: ```python3 manage.py runserver```. In you browser's address bar, navigate to ```https:://127.0.0.1:8000```.
 
