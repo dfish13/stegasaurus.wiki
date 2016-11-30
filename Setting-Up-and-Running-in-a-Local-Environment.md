@@ -1,4 +1,6 @@
 [Setup for Mac OSX](#mac-osx)
+[Setup for Unix/Linux](#unix/linux)
+[Setup for Windows](#windows)
 
 
 ***
