@@ -263,9 +263,6 @@ Still within ```../stegasaurus/site``` run the command: ```python3 manage.py run
 
 ## Windows
 
-
-The Linux and Windows instructions are largely the same. If you are specifically using a Linux machine, skip to step 3.
-
 ## 1 - Install a Virtual Machine
 
 Windows users cannot run the server from a Windows host. They must install a virtual machine so that they can run the server from a Linux host. Oracle VM VirtualBox was used by our team.
