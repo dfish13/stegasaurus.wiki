@@ -1,5 +1,3 @@
-Welcome to the stegasaurus wiki!
-
 Weekly Meetings: 6:30 p.m. at Dirac on Mondays
 
 Subteam Assignments:
