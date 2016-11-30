@@ -1,3 +1,13 @@
+[Setup for Mac OSX](#mac-osx)
+
+[Setup for Unix/Linux](#unixlinux)
+
+[Setup for Windows](#windows)
+
+
+***
+
+## Mac OSX
 ###Step 1: Pre-requisites (Get these if you do not have them already!)###
 **Python 3.0 or newer**
 
@@ -11,7 +21,7 @@ If you have Homebrew just type `brew install git` into your command line.
 
 If you do not have Homebrew, <https://git-scm.com/book/en/v1/Getting-Started-Installing-Git>.
 
-**PostgreSQL**
+**Get PostgreSQL**
 
 Mac: <http://postgresapp.com/>
 
@@ -33,7 +43,7 @@ If you do, you're all set. Type `\q` into the terminal and hit enter to exit fro
 
 Other: <https://www.postgresql.org/download/>
 
-**VirtualEnv**
+**Get VirtualEnv**
 
 Once you have Python on your system, type `pip3 install virtualenv` into your command line. Virtualenv will let you create a virtual environment for you to install packages into for development. We will set one up further down in this wiki.
 
@@ -202,3 +212,11 @@ Site URLS: `cd site/main/urls.py`
 Site Templates (html): `cd site/main/templates/main/<page>.html`
 
 Site Static Files (images, CSS, JavaScript ...): `cd site/main/static/main/`
+
+***
+
+## Unix/Linux
+
+***
+
+## Windows
