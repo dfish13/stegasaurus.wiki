@@ -2,7 +2,7 @@ Stegasaurus is a web application. As such, it will require some setup to build a
 
 **Download the zip containing all of the files you need for this setup and then follow the guide according to your operating system below.**
 
-[Stegasaurus File Download](https://dl.dropboxusercontent.com/u/93810947/stegasaurus.zip)
+**[Stegasaurus File Download](https://dl.dropboxusercontent.com/u/93810947/stegasaurus.zip)**
 
 [Setup for Mac OSX](#mac-osx)
 
