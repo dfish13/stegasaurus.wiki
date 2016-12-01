@@ -89,7 +89,7 @@ Click Create and your machine will show up on the left side of your VirtualBox M
 
 ##3 - Follow the Linux Instructions.
 
-Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Unix/Linux instructions below.
+Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Unix/Linux instructions below. [Setup for Unix/Linux](#unixlinux).
 
 ***
 
