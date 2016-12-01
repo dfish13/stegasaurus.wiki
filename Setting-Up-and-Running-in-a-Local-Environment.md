@@ -6,220 +6,101 @@ Stegasaurus is a web application. As such, it will require some setup to build a
 
 [Setup for Unix/Linux](#unixlinux)
 
+For best results please follow this guide closely.
+
+###What are you making me install?### 
+
+The only thing this setup will install onto your system directly are Python 3, pip for Python3, and PostgreSQL (if you do not already have them). All other dependencies such as Django and the packages used by Stegasaurus will be installed in a Python Virtual Environment and will not be polluting your global machine space.
 
 ***
 
-## Mac OSX
-## 1 - Get Python 3.0 or newer (if you do not already have it)
+##Mac OSX
 
-<https://www.python.org/downloads/>
-
-## 2 - Get PostgreSQL
-
-<http://postgresapp.com/>
-
-Download the zip, unzip it, and move the PostgreSQL app into your Applications folder.
-
-Open a terminal and from the command line open the `~/.bash_profile` file with whatever editor you want. 
-
-Add this line to your `~/.bash_profile` file:
-
-`export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/latest/bin`
-
-Save and close the file. 
-
-To check that you can now access PostgrSQL from the command line open a new terminal window and type `psql`. You should now see something like this:
-
-![psql](http://i.imgur.com/gVnjlut.png)
-
-If you do, you're all set. Type `\q` into the terminal and hit enter to exit from the psql shell.
-
-## 3 - Get VirtualEnv
-
-Once you have Python on your system, type `pip3 install virtualenv` into your command line. Virtualenv will let you create a virtual environment for you to install packages into for development. We will set one up further down in this wiki.
-
-## 4 - Set Up a PostgreSQL Database
-
-Once you installed PostgreSQL, launch it.
-
-On mac you should see this window, and a small elephant in your top bar:
-
-![PostgreSQL Window](http://i.imgur.com/AikBe9v.png)
-
-Open your terminal and type `psql` and you should see something like this:
-
-![psql](http://i.imgur.com/gVnjlut.png)
-
-Execute the following commands in your terminal one at a time to set up the local database you will use for this site development and testing:
-
-`CREATE DATABASE steganography;`
-
-`CREATE USER team WITH PASSWORD 'password';`
-
-`ALTER ROLE team SET client_encoding TO 'utf8';`
-
-`ALTER ROLE team SET default_transaction_isolation TO 'read committed';`
-
-`ALTER ROLE team SET timezone TO 'UTC';`
-
-`ALTER USER team CREATEDB;`
-
-`GRANT ALL PRIVILEGES ON DATABASE steganography TO team;`
-
-`\q`
-
-You now have a database named `steganography` that you will be using locally any time you work on the site. Whenever you plan on working on the site, launch the PostgreSQL app and you are good to go.
-
-## 5 - Unzip files?
-
-## 6 - Set up a VirtualEnv
-
-Make sure you are in the directory you planned on working out of from step 3 (if you are still within the stegasaurus directory, type `cd ..` to get out of it.) and type `virtualenv -p python3 steg-venv`
-This will create a virtual environment named `steg-venv` which you will work out of for this projects development.
-
-To activate the virtual environment, type `source steg-venv/bin/activate`.
-
-You should now see the name of your virtual environment, which is active:
-
-![venv](http://i.imgur.com/gSGfQiR.png)
-
-To deactivate a virtual environment type `deactivate` from any directory. But for now, leave it activated.
-
-## 7 -  Install Django and Other Requirements into your Virtual Environment
-
-`cd` back into the stegasaurus repo directory and type `ls`, you should see a file named `requirements.txt` among other things.
-
-Type `pip3 install -r requirements.txt`
-
-You should now have Django, Psycopg2, Pillow, Numpy and some others installed within your virtual environment.
-
-> **FYI:** Whenever you are going to interact with the site files or develop for the site you MUST activate this virtual environment so that you have access to Django and the other packages!
+1 - Prerequisites (Required before you can do anything else!)
+Python 3.0 or newer: https://www.python.org/downloads/
 
 
-## 8 - Migrate the Database into your Local Branch Copy of the Site
+PostgreSQL 
 
-Assuming you are still within the `stegasaurus` repo directory, `cd site` to go into the `site` directory. This is where all of the Django site project files are.
+1.1 - Download the zip from http://postgresapp.com/. 
+Unzip it, and move the PostgreSQL app into your Applications folder.
 
-If you run ls you should see a directory called `main`, a file called `manage.py` and a directory called `stegasaurus`. 
+1.2 - For the setup script in the next step to be able to access psql from the terminal, you must add PostgreSQL to your path. To do so, open a terminal and execute the following command (it is one long command which this document wraps so just copy paste the entire command into your terminal):
 
-Execute the following commands to migrate the database we created earlier into your local project:
+echo 'export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/latest/bin' >> ~/.bash_profile
 
-`python manage.py makemigrations main`
+1.3 - After executing this command, exit out all terminal windows. We do this to ensure that the next time we open a terminal window, bash shell is updated with the PostgreSQL addition so that we can successfully execute the setup script.
 
-`python manage.py migrate`
+2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
+2.1 - Open a terminal window and move into the Stegasaurus directory you unzipped using cd followed by the path where that directory is. If you were to type ls -l into the terminal you should see this document as well as setup.sh and dbsetup.sql among other files and the site directory.
+ 
+2.2 - Make sure setup.sh has executable privileges on your machine. You can check by doing ls -l and looking at the letters in the far left column next for setup.sh. If you see -rwxr-x--x the file is executable. If you do not see this, type chmod 751 setup.sh into your terminal. This will guarantee that you can execute the setup script by giving it executable privileges.
 
-## 9 - Create a Super User for Access to the Admin Page.
-Assuming you are still within the `site` directory, type `python manage.py createsuperuser`. You will be prompted to enter a username, an email, and a password twice.
+2.3 - Run the setup script by typing ./setup.sh into your terminal window and let it run. This script will completely set up a local environment within that same directory along with all of the dependencies needed to run this site (within a virtual environment) so that you can run it on your machine.
 
-I recommend the following:
+You will be prompted at one point to create an admin username, email, and password before the script can finish. This will allow you to log into the admin side of the Stegasaurus site. This prompt will look something like this:
 
-username: `admin`
-email: admin@steg.com
-password: <Anything you will remember>
 
-## 10 - Check if Everything Works
+When the script is done, you should see something like this in your terminal:
 
-Type `python manage.py runserver` while within the `site` directory to run the project server. You should see something like this:
 
-![runserv](http://i.imgur.com/Zp7w4b5.png)
 
-This means that the local project is successfully running.
+3 - Run Stegasaurus
 
-Open a browser and in the URL bar type `http://127.0.0.1:8000`
+To run Stegasaurus, make sure you are still in that same directory as before. If you do ls -l again, you should see all the same files including a makefile.
 
-If you see something like the image below, everything is working! You're done setting up.
-![site](http://i.imgur.com/ZCYdYYW.png)
+Type make into your terminal to run Stegasaurus. When the site server is running successfully, you should see something like this:
 
-To access the admin side of the site, in your URL type `http://127.0.0.1:8000/admin` and log in with the super user credentials we created in step 7.
+Open any browser window and type http://127.0.0.1:8000 into the URL bar to get to the site. If all went well, you should see the Stegasaurus home page.
 
 ***
 
-## Windows
+##Windows
+1 - Install a Virtual Machine
 
-## 1 - Install a Virtual Machine
+Windows users cannot run the server from a Windows host. They must install a virtual machine so that they can run the server from a Linux host. Oracle VM VirtualBox was used by our team.
 
-Windows users cannot run the server from a Windows host. They must install a virtual machine so that they can run the server from a Linux host. [Oracle VM VirtualBox](https://www.virtualbox.org/wiki/Downloads) was used by our team.
+2 - Setup Linux Image on Virtual Machine
 
-## 2 - Setup Linux Image on Virtual Machine
+Go to the Ubuntu download page and download the image for version 16.04.1 LTS.
 
-Go to the Ubuntu [download page](https://www.ubuntu.com/download/desktop) and download the image for version 16.04.1 LTS. Open VirtualBox. Select the New button. Name your virtual machine, select Type as Linux, and Version as Ubuntu 64 bit (or 32 bit). Click next. Select your memory size. At least 2 GB is recommended for machine to not lag. Click next. Select create a virtual hard disk, and click Create. Select a hard disk file type, and select create. Select whether you want to dynamically allocate the storage or not. The recommended 8.00 GB of space is fine for the purposes of running this site. Click Create and your machine will show up on the left side of your VirtualBox Manager. Select your VM and press click Start. You will be prompted to select a start-up disk. Navigate to where you downloaded the .iso file if it is not already selected and click open. Then click Start. The disk will boot into a live version. Select install Ubuntu, and follow the on-screen installation instructions.
+Open VirtualBox and select the New button.
 
-## 3 - Follow the Linux Instructions.
+Name your virtual machine, select Type as Linux, and Version as Ubuntu 64 bit (or 32 bit depending on your machine) and then click next.
 
-Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Linux instructions: [Setup for Unix/Linux](#unixlinux).
+Select your memory size. At least 2 GB is recommended for machine to not lag. Click next. 
+
+Select create a virtual hard disk, and click Create.
+
+Select a hard disk file type, and select create. Select whether you want to dynamically allocate the storage or not.The recommended 8.00 GB of space is fine for the purposes of running this site.
+
+Click Create and your machine will show up on the left side of your VirtualBox Manager. Select your VM and press click Start. You will be prompted to select a start-up disk. Navigate to where you downloaded the .iso file if it is not already selected and click open. Then click Start. The disk will boot into a live version. Select install Ubuntu, and follow the on-screen installation instructions.
+
+3 - Follow the Linux Instructions.
+
+Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Unix/Linux instructions below.
 
 ***
 
-## Unix/Linux
+##Unix/Linux
 
 These instructions are specific to Ubuntu 16.04.1 LTS, but they should work on other Debian derived systems.
+1 - Prerequisites (Required before you can do anything else!)
+Python 3.0 or newer: https://www.python.org/downloads/
 
-## 1 - Install PostgreSQL
+2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
+2.1 - Open a terminal window and move into the Stegasaurus directory you unzipped using cd followed by the path where that directory is. If you were to type ls -l into the terminal you should see this document as well as setup.sh and dbsetup.sql among other files and the site directory. If you see something similar to this, you are in the right spot.
+ 
+2.2 - Make sure setup.sh has executable privileges on your machine. You can check by doing ls -l and looking at the letters in the far left column next for setup.sh. If you see -rwxr-x--x the file is executable. If you do not see this, type chmod 751 setup.sh into your terminal. This will guarantee that you can execute the setup script by giving it executable privileges.
 
-To install postgreSQL, open your terminal. Run the commands:
+2.3 - Run the setup script by typing ./setup.sh into your terminal window and let it run. This script will completely set up a local environment within that same directory along with installing PostgreSQL and all of the dependencies needed to run this site (within a virtual environment) so that you can run it on your machine.
 
-```sudo apt-get update```
+You will be prompted at one point to create an admin username, email, and password before the script can finish. This will allow you to log into the admin side of the Stegasaurus site. This prompt will look something like this:
+When the script is done, you should see something like this in your terminal:
 
-```sudo apt-get install postgresql postgresql-contrib```
+3 - Run Stegasaurus
+To run Stegasaurus, make sure you are still in that same directory as before. If you do ls -l again, you should see all the same files including a makefile.
 
-```sudo apt-get install postgresql libpq-dev postgresql-client postgresql-client-common```
+Type make into your terminal to run Stegasaurus. When the site server is running successfully, you should see something like this:
 
-## 2 - Install pip for python 3
-
-In you open terminal run the command: ```sudo apt-get install python3-pip```.
-
-## 3 - Install VirtualEnv
-
-In your open terminal run the command: ```pip3 install virtualenv```.
-
-## 4 - Set Up postgreSQL Database
-
-In your open terminal, switch to your postgres account by running the following command: ```sudo -u postgres psql```. To set up your database, run the following commands:
-
-``CREATE DATABASE steganography;```
-
-```CREATE USER team WITH PASSWORD 'password';```
-
-```ALTER ROLE team SET client_encoding TO 'utf8';```
-
-```ALTER ROLE team SET client_encoding TO 'utf8';```
-
-```ALTER ROLE team SET default_transaction_isolation TO 'read committed';```
-
-```ALTER ROLE team SET timezone TO 'UTC';```
-
-```ALTER USER team CREATEDB;```
-
-```GRANT ALL PRIVILEGES ON DATABASE steganography TO team;```
-
-`\q`
-
-## 5 - Retrieve Source Code
-
-Unzip your .zip file containing the repository code into the folder you wish to work out of.
-
-## 6 - Set Up a New VirtualEnv
-
-In your open terminal, use the ```cd``` command to navigate to your directory which contains the folder stegasaurus. Run the command: ```virtualenv -p python3 steg-venv```. From the same directory, use the command ```source steg-venv/bin/activate``` to activate your virtual environment. Your virtual environment should be active whenever you are working with the site, as well as for the rest of this set up. If you wish to deactivate your virtual environment, run the command: ```deactivate```
-
-## 7 - Install Dependencies Into the VirtualEnv 
-
-Use the ```cd``` command to navigate into the stegasaurus repo directory. Run the command: ```sudo pip3 install -r requirements.txt```
-
-## 8 - Migrate Database Into Local Copy of Site
-
-Use the ```cd``` command to navigate to ```../stegasaurus/site```. Run the commands:
-
-```python3 manage.py makemigrations main```
-
-```python3 manage.py migrate```
-
-## 9 - Create A Super User for Admin Access
-
-This is so that you can access the admin page. To do so, within ```../stegasuarus/site```, run the commands:
-
-```python3 manage.py createsuperuser```. Enter a username, email, and password.
-
-## 10 - Run the Site Locally
-
-Still within ```../stegasaurus/site``` run the command: ```python3 manage.py runserver```. In you browser's address bar, navigate to ```https:://127.0.0.1:8000```.
+Open any browser window and type http://127.0.0.1:8000 into the URL bar to get to the site. If all went well, you should see the Stegasaurus home page.
