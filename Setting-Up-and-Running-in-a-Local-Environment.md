@@ -41,7 +41,7 @@ Unzip it, and move the PostgreSQL app into your Applications folder.
 
 ##2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
 
-**2.1 -** Open a terminal window and move into the Stegasaurus directory you unzipped using `cd` followed by the path where that directory is. If you were to type `ls -l` into the terminal you should see this document as well as `setup.sh` and `dbsetup.sql` among other files and the site directory.
+**2.1 -** Open a terminal window and move into the Stegasaurus directory you unzipped using `cd` followed by the path where that directory is. If you were to type `ls -l` into the terminal you should see the `USAGE.pdf` document as well as `setup.sh` and `dbsetup.sql` among other files and the site directory.
 
 ![lsscreenshot](http://i.imgur.com/zxyDQci.png)
  
@@ -109,7 +109,7 @@ These instructions are specific to Ubuntu 16.04.1 LTS, but they should work on o
 
 ##2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
 
-**2.1 -** Open a terminal window and move into the Stegasaurus directory you unzipped using `cd` followed by the path where that directory is. If you were to type `ls -l` into the terminal you should see this document as well as `setup.sh` and `dbsetup.sql` among other files and the site directory. If you see something similar to this, you are in the right spot.
+**2.1 -** Open a terminal window and move into the Stegasaurus directory you unzipped using `cd` followed by the path where that directory is. If you were to type `ls -l` into the terminal you should see the `USAGE.pdf` document as well as `setup.sh` and `dbsetup.sql` among other files and the site directory. If you see something similar to this, you are in the right spot.
 
 ![linls](http://i.imgur.com/a5gdx7U.png)
  
