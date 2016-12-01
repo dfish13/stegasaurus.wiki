@@ -1,5 +1,9 @@
 Stegasaurus is a web application. As such, it will require some setup to build and run locally. Typically, this site would be accessed by a simple URL if the site was live and in production online. For best results please follow this guide closely.
 
+**Download the zip containing all of the files you need for this setup and then follow the guide according to your operating system below.**
+
+[Stegasaurus File Download](https://dl.dropboxusercontent.com/u/93810947/stegasaurus.zip)
+
 [Setup for Mac OSX](#mac-osx)
 
 [Setup for Windows](#windows)
