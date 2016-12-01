@@ -26,9 +26,9 @@ The only thing this setup will install onto your system directly are Python 3, p
 * Python 3.0 or newer: https://www.python.org/downloads/
 
 
-* PostgreSQL 
+* PostgreSQL (Installation steps 1.1 - 1.3)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**1.1 -** Download the zip from http://postgresapp.com/. 
+**1.1 -** Download the zip from http://postgresapp.com/. 
 Unzip it, and move the PostgreSQL app into your Applications folder.
 
 **1.2 -** For the setup script in the next step to be able to access psql from the terminal, you must add PostgreSQL to your path. To do so, open a terminal and execute the following command (it is one long command which this document wraps so just copy paste the entire command into your terminal):
