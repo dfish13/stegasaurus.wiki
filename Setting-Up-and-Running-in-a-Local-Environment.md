@@ -103,7 +103,9 @@ These instructions are specific to Ubuntu 16.04.1 LTS, but they should work on o
 
 ##1 - Prerequisites (Required before you can do anything else!)
 
-Python 3.0 or newer: https://www.python.org/downloads/
+>If you definitely already have Python 3 you can continue on to step 2.
+
+**Python 3.0 or newer:** https://www.python.org/downloads/
 
 ##2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
 
