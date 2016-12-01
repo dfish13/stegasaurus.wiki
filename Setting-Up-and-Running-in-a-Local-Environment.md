@@ -37,7 +37,7 @@ Unzip it, and move the PostgreSQL app into your Applications folder.
 
 **1.3 -** After executing this command, exit out all terminal windows. We do this to ensure that the next time we open a terminal window, bash shell is updated with the PostgreSQL addition so that we can successfully execute the setup script.
 
-**2 -** Set up and Build Stegasaurus (Only needs to be done once, the first time.)
+##2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
 
 **2.1 -** Open a terminal window and move into the Stegasaurus directory you unzipped using `cd` followed by the path where that directory is. If you were to type `ls -l` into the terminal you should see this document as well as `setup.sh` and `dbsetup.sql` among other files and the site directory.
 
@@ -55,7 +55,7 @@ When the script is done, you should see something like this in your terminal:
 
 ![setupcomplete](http://i.imgur.com/2UDMHxx.png)
 
-3 - Run Stegasaurus
+##3 - Run Stegasaurus
 
 To run Stegasaurus, make sure you are still in that same directory as before. If you do ls -l again, you should see all the same files including a makefile.
 
@@ -65,12 +65,13 @@ Open any browser window and type http://127.0.0.1:8000 into the URL bar to get t
 
 ***
 
-##Windows
-1 - Install a Virtual Machine
+#Windows
+
+##1 - Install a Virtual Machine
 
 Windows users cannot run the server from a Windows host. They must install a virtual machine so that they can run the server from a Linux host. Oracle VM VirtualBox was used by our team.
 
-2 - Setup Linux Image on Virtual Machine
+##2 - Setup Linux Image on Virtual Machine
 
 Go to the Ubuntu download page and download the image for version 16.04.1 LTS.
 
@@ -86,19 +87,22 @@ Select a hard disk file type, and select create. Select whether you want to dyna
 
 Click Create and your machine will show up on the left side of your VirtualBox Manager. Select your VM and press click Start. You will be prompted to select a start-up disk. Navigate to where you downloaded the .iso file if it is not already selected and click open. Then click Start. The disk will boot into a live version. Select install Ubuntu, and follow the on-screen installation instructions.
 
-3 - Follow the Linux Instructions.
+##3 - Follow the Linux Instructions.
 
 Now that you have a virtual machine installed, from within the virtual machine, all of the instructions will be identical to those of the Unix/Linux instructions below.
 
 ***
 
-##Unix/Linux
+#Unix/Linux
 
 These instructions are specific to Ubuntu 16.04.1 LTS, but they should work on other Debian derived systems.
-1 - Prerequisites (Required before you can do anything else!)
+
+##1 - Prerequisites (Required before you can do anything else!)
+
 Python 3.0 or newer: https://www.python.org/downloads/
 
-2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
+##2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
+
 2.1 - Open a terminal window and move into the Stegasaurus directory you unzipped using cd followed by the path where that directory is. If you were to type ls -l into the terminal you should see this document as well as setup.sh and dbsetup.sql among other files and the site directory. If you see something similar to this, you are in the right spot.
  
 2.2 - Make sure setup.sh has executable privileges on your machine. You can check by doing ls -l and looking at the letters in the far left column next for setup.sh. If you see -rwxr-x--x the file is executable. If you do not see this, type chmod 751 setup.sh into your terminal. This will guarantee that you can execute the setup script by giving it executable privileges.
@@ -108,7 +112,8 @@ Python 3.0 or newer: https://www.python.org/downloads/
 You will be prompted at one point to create an admin username, email, and password before the script can finish. This will allow you to log into the admin side of the Stegasaurus site. This prompt will look something like this:
 When the script is done, you should see something like this in your terminal:
 
-3 - Run Stegasaurus
+##3 - Run Stegasaurus
+
 To run Stegasaurus, make sure you are still in that same directory as before. If you do ls -l again, you should see all the same files including a makefile.
 
 Type make into your terminal to run Stegasaurus. When the site server is running successfully, you should see something like this:
