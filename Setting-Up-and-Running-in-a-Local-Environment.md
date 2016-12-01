@@ -22,34 +22,38 @@ The only thing this setup will install onto your system directly are Python 3, p
 
 ##Mac OSX
 
-1 - Prerequisites (Required before you can do anything else!)
-Python 3.0 or newer: https://www.python.org/downloads/
+**1 - Prerequisites** (Required before you can do anything else!)
+* Python 3.0 or newer: https://www.python.org/downloads/
 
 
-PostgreSQL 
+*PostgreSQL 
 
-1.1 - Download the zip from http://postgresapp.com/. 
+**1.1 -** Download the zip from http://postgresapp.com/. 
 Unzip it, and move the PostgreSQL app into your Applications folder.
 
-1.2 - For the setup script in the next step to be able to access psql from the terminal, you must add PostgreSQL to your path. To do so, open a terminal and execute the following command (it is one long command which this document wraps so just copy paste the entire command into your terminal):
+**1.2 -** For the setup script in the next step to be able to access psql from the terminal, you must add PostgreSQL to your path. To do so, open a terminal and execute the following command (it is one long command which this document wraps so just copy paste the entire command into your terminal):
 
-echo 'export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/latest/bin' >> ~/.bash_profile
+`echo 'export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/latest/bin' >> ~/.bash_profile`
 
-1.3 - After executing this command, exit out all terminal windows. We do this to ensure that the next time we open a terminal window, bash shell is updated with the PostgreSQL addition so that we can successfully execute the setup script.
+**1.3 -** After executing this command, exit out all terminal windows. We do this to ensure that the next time we open a terminal window, bash shell is updated with the PostgreSQL addition so that we can successfully execute the setup script.
 
-2 - Set up and Build Stegasaurus (Only needs to be done once, the first time.)
-2.1 - Open a terminal window and move into the Stegasaurus directory you unzipped using cd followed by the path where that directory is. If you were to type ls -l into the terminal you should see this document as well as setup.sh and dbsetup.sql among other files and the site directory.
+**2 -** Set up and Build Stegasaurus (Only needs to be done once, the first time.)
+
+**2.1 -** Open a terminal window and move into the Stegasaurus directory you unzipped using `cd` followed by the path where that directory is. If you were to type `ls -l` into the terminal you should see this document as well as `setup.sh` and `dbsetup.sql` among other files and the site directory.
+
+![lsscreenshot](http://i.imgur.com/zxyDQci.png)
  
-2.2 - Make sure setup.sh has executable privileges on your machine. You can check by doing ls -l and looking at the letters in the far left column next for setup.sh. If you see -rwxr-x--x the file is executable. If you do not see this, type chmod 751 setup.sh into your terminal. This will guarantee that you can execute the setup script by giving it executable privileges.
+**2.2 -** Make sure setup.sh has executable privileges on your machine. You can check by doing ls -l and looking at the letters in the far left column next for `setup.sh`. If you see `-rwxr-x--x` the file is executable. If you do not see this, type `chmod 751 setup.sh` into your terminal. This will guarantee that you can execute the setup script by giving it executable privileges.
 
-2.3 - Run the setup script by typing ./setup.sh into your terminal window and let it run. This script will completely set up a local environment within that same directory along with all of the dependencies needed to run this site (within a virtual environment) so that you can run it on your machine.
+**2.3 -** Run the setup script by typing `./setup.sh` into your terminal window and let it run. This script will completely set up a local environment within that same directory along with all of the dependencies needed to run this site (within a virtual environment) so that you can run it on your machine.
 
 You will be prompted at one point to create an admin username, email, and password before the script can finish. This will allow you to log into the admin side of the Stegasaurus site. This prompt will look something like this:
 
+![createsuperuser](http://i.imgur.com/g8YXF0b.png)
 
 When the script is done, you should see something like this in your terminal:
 
-
+![setupcomplete](http://i.imgur.com/2UDMHxx.png)
 
 3 - Run Stegasaurus
 
