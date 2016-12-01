@@ -8,7 +8,7 @@ Stegasaurus is a web application. As such, it will require some setup to build a
 
 For best results please follow this guide closely.
 
-###What are you making me install?### 
+###What are you making me install?
 
 The only thing this setup will install onto your system directly are Python 3, pip for Python3, and PostgreSQL (if you do not already have them). All other dependencies such as Django and the packages used by Stegasaurus will be installed in a Python Virtual Environment and will not be polluting your global machine space.
 
