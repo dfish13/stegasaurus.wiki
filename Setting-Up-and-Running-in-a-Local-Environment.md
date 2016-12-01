@@ -45,7 +45,7 @@ Unzip it, and move the PostgreSQL app into your Applications folder.
 
 ![lsscreenshot](http://i.imgur.com/zxyDQci.png)
  
-**2.2 -** Make sure setup.sh has executable privileges on your machine. You can check by doing ls -l and looking at the letters in the far left column next for `setup.sh`. If you see `-rwxr-x--x` the file is executable. If you do not see this, type `chmod 751 setup.sh` into your terminal. This will guarantee that you can execute the setup script by giving it executable privileges.
+**2.2 -** Make sure `setup.sh` has executable privileges on your machine. You can check by doing `ls -l` and looking at the letters in the far left column next for `setup.sh`. If you see `-rwxr-x--x` the file is executable. If you do not see this, type `chmod 751 setup.sh` into your terminal. This will guarantee that you can execute the setup script by giving it executable privileges.
 
 **2.3 -** Run the setup script by typing `./setup.sh` into your terminal window and let it run. This script will completely set up a local environment within that same directory along with all of the dependencies needed to run this site (within a virtual environment) so that you can run it on your machine.
 
