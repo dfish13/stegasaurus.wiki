@@ -24,6 +24,8 @@ The only thing this setup will install onto your system directly are Python 3, p
 
 ##1 - Prerequisites (Required before you can do anything else!)
 
+If you have Python 3 and PostgreSQL you can continue on.
+
 Python 3.0 or newer: https://www.python.org/downloads/
 
 PostgreSQL (Installation steps 1.1 - 1.3)
