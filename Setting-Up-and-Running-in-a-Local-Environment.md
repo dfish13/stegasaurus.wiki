@@ -28,14 +28,14 @@ The only thing this setup will install onto your system directly are Python 3, p
 
 * PostgreSQL (Installation steps 1.1 - 1.3)
 
-**1.1 -** Download the zip from http://postgresapp.com/. 
+>**1.1 -** Download the zip from http://postgresapp.com/. 
 Unzip it, and move the PostgreSQL app into your Applications folder.
 
-**1.2 -** For the setup script in the next step to be able to access psql from the terminal, you must add PostgreSQL to your path. To do so, open a terminal and execute the following command (it is one long command which this document wraps so just copy paste the entire command into your terminal):
+>**1.2 -** For the setup script in the next step to be able to access psql from the terminal, you must add PostgreSQL to your path. To do so, open a terminal and execute the following command (it is one long command which this document wraps so just copy paste the entire command into your terminal):
 
-`echo 'export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/latest/bin' >> ~/.bash_profile`
+>`echo 'export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/latest/bin' >> ~/.bash_profile`
 
-**1.3 -** After executing this command, exit out all terminal windows. We do this to ensure that the next time we open a terminal window, bash shell is updated with the PostgreSQL addition so that we can successfully execute the setup script.
+>**1.3 -** After executing this command, exit out all terminal windows. We do this to ensure that the next time we open a terminal window, bash shell is updated with the PostgreSQL addition so that we can successfully execute the setup script.
 
 **2 -** Set up and Build Stegasaurus (Only needs to be done once, the first time.)
 
