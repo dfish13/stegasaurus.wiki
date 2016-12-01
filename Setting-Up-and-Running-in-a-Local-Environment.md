@@ -1,4 +1,4 @@
-Stegasaurus is a web application. As such, it will require some setup to build and run locally. Typically, this site would be accessed by a simple URL if the site was live and in production online.
+Stegasaurus is a web application. As such, it will require some setup to build and run locally. Typically, this site would be accessed by a simple URL if the site was live and in production online. For best results please follow this guide closely.
 
 [Setup for Mac OSX](#mac-osx)
 
@@ -6,7 +6,7 @@ Stegasaurus is a web application. As such, it will require some setup to build a
 
 [Setup for Unix/Linux](#unixlinux)
 
-For best results please follow this guide closely.
+***
 
 ###What are you making me install?
 
