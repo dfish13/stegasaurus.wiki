@@ -26,9 +26,9 @@ The only thing this setup will install onto your system directly are Python 3, p
 
 If you definitely already have Python 3 and PostgreSQL you can continue on to step 2.
 
-Python 3.0 or newer: https://www.python.org/downloads/
+**Python 3.0 or newer:** https://www.python.org/downloads/
 
-PostgreSQL (Installation steps 1.1 - 1.3)
+**PostgreSQL (Installation steps 1.1 - 1.3)**
 
 **1.1 -** Download the zip from http://postgresapp.com/. 
 Unzip it, and move the PostgreSQL app into your Applications folder.
