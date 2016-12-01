@@ -4,6 +4,8 @@ Stegasaurus is a web application. As such, it will require some setup to build a
 
 **[Stegasaurus File Download](https://dl.dropboxusercontent.com/u/93810947/stegasaurus.zip)**
 
+***
+
 [Setup for Mac OSX](#mac-osx)
 
 [Setup for Windows](#windows)
